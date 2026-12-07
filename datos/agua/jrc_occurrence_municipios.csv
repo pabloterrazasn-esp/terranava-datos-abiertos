@@ -1,0 +1,345 @@
+cod_gadm,departamento,municipio,area_municipio_km2,area_agua_total_km2,pct_agua_permanente,pct_agua_estacional,pct_agua_ocasional,ocurrencia_media_pct,fuente,fecha_carga
+BOL.3.1.1_2,Beni,San Javier,8787.51,391.497,0.9698,0.535,2.3066,1.53,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.1.2_2,Beni,Trinidad,1899.96,105.112,0.8237,0.4776,3.4318,1.534,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.2.1_2,Beni,Puerto Menor de Rurrenabaque,2519.79,49.667,0.1156,0.1353,1.4354,0.405,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.2.2_2,Beni,Reyes,11899.78,810.176,1.9236,0.3996,3.5003,2.466,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.2.3_2,Beni,San Borja,8798.99,154.96,0.1323,0.0934,1.281,0.338,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.2.4_2,Beni,Santa Rosa,9497.73,585.678,2.9996,0.1584,2.1165,3.201,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.3.1_2,Beni,Baures,17683.41,554.437,1.0858,0.1178,1.4784,1.175,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.3.2_2,Beni,Huacaraje,5512.74,269.249,1.0926,0.5653,2.5202,1.635,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.3.3_2,Beni,Magdalena,14100.33,1231.308,1.066,0.3105,6.0928,1.636,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.4.1_2,Beni,Puerto Siles,2084.81,438.191,5.4785,1.7859,10.7128,7.462,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.4.2_2,Beni,San Joaquín,8642.24,2536.504,2.7071,1.1131,21.2842,4.301,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.4.3_2,Beni,San Ramón,7989.25,931.821,1.4269,0.1732,8.3768,1.893,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.5.1_2,Beni,Loreto,6827.3,1126.664,2.9886,1.1057,10.0252,4.548,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.5.2_2,Beni,San Andrés,9964.88,469.804,2.6641,0.3329,1.0367,2.865,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.6.1_2,Beni,San Ignacio,25116.76,1635.704,0.7007,0.3562,4.5149,1.218,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.7.1_2,Beni,Guayaramerín,6436.8,289.122,1.9163,0.3443,1.5809,2.133,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.7.2_2,Beni,Riberalta,12795.61,293.211,0.6265,0.3309,1.0024,0.912,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.8.1_2,Beni,Exaltación,24921.51,3596.071,5.0573,0.2811,7.0035,5.506,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.3.8.2_2,Beni,Santa Ana,21308.1,1331.346,0.4818,0.1736,4.6896,0.814,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.1.1_2,Chuquisaca,Azurduy,1729.24,6.958,0.0,0.0031,0.3414,0.03,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.1.2_2,Chuquisaca,Tarvita,1354.21,4.845,0.0024,0.0196,0.2843,0.044,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.2.1_2,Chuquisaca,Villa Serrano,1730.3,11.833,0.0001,0.0137,0.5716,0.105,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.3.1_2,Chuquisaca,Huacareta,2963.87,9.358,0.0014,0.0136,0.2553,0.041,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.3.2_2,Chuquisaca,Monteagudo,3379.82,8.165,0.0033,0.0192,0.1843,0.038,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.4.1_2,Chuquisaca,Huacaya,1280.04,0.508,0.0,0.0,0.034,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.4.2_2,Chuquisaca,Macharetí,7973.53,2.716,0.0001,0.0011,0.028,0.004,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.4.3_2,Chuquisaca,Villa Vaca Guzmán,3778.91,7.511,0.0023,0.0121,0.1557,0.034,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.5.1_2,Chuquisaca,Camargo,2084.91,7.793,0.0157,0.0622,0.2421,0.102,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.5.2_2,Chuquisaca,Incahuasi,1043.24,5.698,0.0,0.0136,0.454,0.073,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.5.3_2,Chuquisaca,San Lucas,3890.93,13.67,0.0007,0.0098,0.2903,0.037,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.5.4_2,Chuquisaca,Villa Charcas,688.56,1.928,0.0,0.0355,0.2042,0.047,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.6.1_2,Chuquisaca,Poroma,1433.49,4.803,0.0003,0.0221,0.2645,0.052,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.6.2_2,Chuquisaca,Sucre,1680.83,2.271,0.0001,0.0085,0.107,0.025,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.6.3_2,Chuquisaca,Yotala,434.53,3.778,0.0007,0.0216,0.722,0.082,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.7.1_2,Chuquisaca,Culpina,3895.73,42.578,0.0703,0.0866,0.7789,0.241,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.7.2_2,Chuquisaca,Las Carreras,905.94,3.179,0.0006,0.009,0.2909,0.056,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.7.3_2,Chuquisaca,Villa Abecia,660.76,2.525,0.0492,0.0674,0.2106,0.133,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.8.1_2,Chuquisaca,Alcalá,305.6,0.03,0.0,0.0,0.0083,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.8.2_2,Chuquisaca,El Villar,890.12,2.603,0.0,0.0015,0.2489,0.018,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.8.3_2,Chuquisaca,Padilla,1666.85,3.715,0.0001,0.0168,0.1739,0.038,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.8.4_2,Chuquisaca,Sopachui,586.43,0.333,0.0,0.0,0.0487,0.002,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.8.5_2,Chuquisaca,Tomina,812.33,0.539,0.0,0.0,0.0568,0.01,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.9.1_2,Chuquisaca,Tarabuco,1082.58,0.785,0.0,0.0024,0.0596,0.01,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.9.2_2,Chuquisaca,Yamparáez,642.58,3.995,0.0054,0.0602,0.4666,0.105,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.10.1_2,Chuquisaca,Mojocoya,1239.34,5.164,0.0,0.0082,0.3484,0.046,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.10.2_2,Chuquisaca,Presto,1351.49,3.195,0.0,0.0293,0.173,0.05,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.10.3_2,Chuquisaca,Villa Ricardo Mugia - Icla,801.28,4.992,0.0,0.0107,0.5226,0.063,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.1.10.4_2,Chuquisaca,Zudañez,657.59,0.608,0.0,0.0,0.0791,0.009,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.1.1_2,Cochabamba,Arani,205.97,0.58,0.0602,0.0381,0.1426,0.094,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.1.2_2,Cochabamba,Vacas,348.85,21.723,3.0705,0.378,1.8809,3.416,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.2.1_2,Cochabamba,Arque,519.11,0.063,0.0,0.0001,0.0103,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.2.2_2,Cochabamba,Tacopaya,587.38,0.072,0.0,0.0,0.0105,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.3.1_2,Cochabamba,Ayopaya,1498.99,2.601,0.0015,0.0146,0.1323,0.034,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.3.2_2,Cochabamba,Cocapata,7120.56,25.539,0.0583,0.0458,0.2028,0.112,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.3.3_2,Cochabamba,Morochata,737.65,0.902,0.0434,0.0205,0.0407,0.059,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.4.1_2,Cochabamba,Bolivar,684.55,0.041,0.0,0.0016,0.0035,0.002,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.5.1_2,Cochabamba,Aiquile,2684.67,9.396,0.0001,0.0354,0.264,0.064,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.5.2_2,Cochabamba,Omereque,767.13,4.393,0.0,0.0066,0.4835,0.048,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.5.3_2,Cochabamba,Pasorapa,2380.29,14.107,0.0015,0.0197,0.486,0.081,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.6.1_2,Cochabamba,Capinota,568.68,0.97,0.0,0.0017,0.1443,0.02,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.6.2_2,Cochabamba,Santivañez,299.73,1.939,0.0,0.0,0.5537,0.064,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.6.3_2,Cochabamba,Sicaya,115.37,0.021,0.0,0.0,0.0159,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.7.1_2,Cochabamba,Chimoré,2787.73,244.08,0.5181,0.7043,6.2698,1.748,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.7.2_2,Cochabamba,Entre Ríos,2197.38,64.616,0.0712,0.1781,2.2674,0.427,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.7.3_2,Cochabamba,Pocona,909.29,0.803,0.0014,0.0051,0.0691,0.015,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.7.4_2,Cochabamba,Pojo,2405.7,11.35,0.024,0.037,0.3427,0.085,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.7.5_2,Cochabamba,Puerto Villarroel,1978.35,125.465,0.0947,0.2662,5.0665,0.841,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.7.6_2,Cochabamba,Totora,2135.76,9.308,0.0229,0.0644,0.2857,0.1,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.8.1_2,Cochabamba,Cochabamba,287.54,3.714,0.0519,0.4634,0.5902,0.441,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.9.1_2,Cochabamba,Colomi,515.45,17.029,1.5364,0.6674,0.6237,1.982,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.9.2_2,Cochabamba,Sacaba,750.75,7.224,0.2158,0.1666,0.4411,0.387,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.9.3_2,Cochabamba,Villa Tunari,11176.12,447.198,0.0955,0.1584,3.1702,0.519,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.10.1_2,Cochabamba,Anzaldo,669.69,1.043,0.0,0.0023,0.1309,0.019,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.10.2_2,Cochabamba,Arbieto,147.8,20.145,3.0743,1.8216,6.7697,5.39,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.10.3_2,Cochabamba,Sacabamba,196.27,0.203,0.0,0.0116,0.077,0.018,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.10.4_2,Cochabamba,Tarata,338.73,0.883,0.0165,0.0433,0.1634,0.074,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.11.1_2,Cochabamba,Cliza,55.72,0.711,0.0,0.0,1.0929,0.027,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.11.2_2,Cochabamba,Toco,61.9,0.104,0.0,0.0166,0.1269,0.032,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.11.3_2,Cochabamba,Tolata,71.35,7.862,2.1809,2.0893,5.1585,4.022,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.12.1_2,Cochabamba,Alalay,418.8,0.044,0.0,0.0,0.0089,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.12.2_2,Cochabamba,Mizque,1879.61,2.506,0.0,0.0042,0.11,0.018,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.12.3_2,Cochabamba,Vila Vila,598.41,0.754,0.0,0.0071,0.1008,0.014,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.13.1_2,Cochabamba,Punata,85.91,1.272,0.0,0.0,1.2668,0.107,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.13.2_2,Cochabamba,San Benito,141.27,0.618,0.0624,0.0338,0.2782,0.106,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.13.3_2,Cochabamba,Tacachi,19.98,0.027,0.0,0.0,0.1176,0.003,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.13.4_2,Cochabamba,Villa Gualberto Villarroel,72.65,0.043,0.0,0.0,0.0505,0.009,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.13.5_2,Cochabamba,Villa Rivero,99.66,0.178,0.0,0.0007,0.1525,0.01,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.14.1_2,Cochabamba,Colcapirhua,29.2,0.38,0.0,0.0,1.1161,0.054,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.14.2_2,Cochabamba,Quillacollo,567.33,9.151,0.1892,0.0691,1.122,0.359,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.14.3_2,Cochabamba,Sipesipe,504.96,0.06,0.0004,0.0001,0.0096,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.14.4_2,Cochabamba,Tiquipaya,316.9,1.693,0.2405,0.0864,0.1303,0.298,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.14.5_2,Cochabamba,Vinto,214.99,0.144,0.012,0.0044,0.041,0.021,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.15.1_2,Cochabamba,Tapacarí,1568.75,0.15,0.0,0.0001,0.0081,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.16.1_2,Cochabamba,Shinahota,737.91,34.463,0.037,0.1344,3.8254,0.433,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.2.16.2_2,Cochabamba,Tiraque,1989.12,11.728,0.118,0.0688,0.3178,0.194,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.2.1_2,La Paz,Ixiamas,37122.92,710.988,0.2375,0.1614,1.2394,0.484,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.2.2_2,La Paz,San Buenaventura,2967.29,144.629,0.6758,0.4474,3.0464,1.338,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.3.1_2,La Paz,Ayo Ayo,558.71,0.28,0.0004,0.007,0.0356,0.01,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.3.2_2,La Paz,Calamarca,480.56,0.442,0.0002,0.0008,0.0777,0.01,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.3.3_2,La Paz,Collana,106.34,0.101,0.0028,0.0069,0.0714,0.013,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.3.4_2,La Paz,Colquencha,341.29,0.501,0.0391,0.0164,0.0701,0.056,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.3.5_2,La Paz,Patacamaya,556.83,0.099,0.0,0.0,0.0152,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.3.6_2,La Paz,Sicasica,1738.32,54.592,0.0148,0.0998,2.5731,0.397,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.3.7_2,La Paz,Umala,870.78,19.549,0.1081,0.3094,1.5037,0.588,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.4.1_2,La Paz,Charazani,2475.96,8.208,0.0945,0.0229,0.1663,0.125,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.4.2_2,La Paz,Curva,584.89,5.289,0.5771,0.0523,0.1443,0.585,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.5.1_2,La Paz,Escoma,121.22,6.06,0.0,0.0024,4.274,0.205,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.5.2_2,La Paz,Humanata,289.49,1.092,0.0203,0.0056,0.297,0.044,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.5.3_2,La Paz,Lago Titicaca,958.5,1118.962,98.5057,0.2315,1.1414,95.724,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.5.4_2,La Paz,Mocomoco,653.18,1.415,0.0089,0.0082,0.1683,0.027,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.5.5_2,La Paz,Puerto Acosta,352.24,5.855,0.0103,0.0183,1.3937,0.091,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.5.6_2,La Paz,Puerto Mayor de Carabuco,385.36,3.877,0.0042,0.0133,0.8434,0.066,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.6.1_2,La Paz,Alto Beni,1045.31,25.863,0.0374,0.2398,1.8398,0.451,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.6.2_2,La Paz,Caranavi,1553.7,8.17,0.0028,0.0302,0.417,0.073,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.7.1_2,La Paz,Apolo,14235.8,172.301,0.0865,0.1017,0.8472,0.269,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.7.2_2,La Paz,Pelechuco,2449.34,44.294,1.0458,0.0805,0.4208,1.109,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.8.1_2,La Paz,Catacora,524.25,0.57,0.0,0.0254,0.0676,0.03,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.8.2_2,La Paz,Santiago de Machaca,1303.06,1.064,0.0,0.0012,0.0687,0.005,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.9.1_2,La Paz,Chacarilla,363.32,10.115,0.1231,0.5397,1.72,0.865,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.9.2_2,La Paz,Papel Pampa,860.55,14.161,0.0364,0.1914,1.1806,0.373,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.9.3_2,La Paz,San Pedro de Curahuara,790.49,10.013,0.0254,0.1352,0.9234,0.3,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.10.1_2,La Paz,Desaguadero,103.95,21.505,1.9711,2.0471,13.6816,5.393,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.10.2_2,La Paz,Jesús de Machaka,992.47,60.738,0.1127,0.4246,4.7,1.125,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.10.3_2,La Paz,La (Marka) San Andrés de Machaca,1535.23,74.886,0.0234,0.0687,4.0821,0.568,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.10.4_2,La Paz,Lago Titicaca,417.16,486.877,87.0443,4.5851,8.2486,89.327,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.10.5_2,La Paz,Puerto Mayor de Guaqui,191.02,7.36,0.0012,0.0035,3.2929,0.092,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.10.6_2,La Paz,Taraco,114.71,13.399,0.0167,0.1552,9.8242,0.591,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.10.7_2,La Paz,Tiahuanacu,352.58,6.065,0.0,0.0,1.4719,0.078,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.10.8_2,La Paz,Viacha,848.95,5.241,0.0004,0.0089,0.5189,0.048,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.11.1_2,La Paz,Cajuata,712.03,0.399,0.001,0.0008,0.0461,0.009,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.11.2_2,La Paz,Colquiri,1011.46,0.663,0.0054,0.011,0.0397,0.018,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.11.3_2,La Paz,Ichoca,839.86,0.37,0.011,0.0046,0.0222,0.015,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.11.4_2,La Paz,Inquisivi,3289.1,11.408,0.0082,0.0301,0.2585,0.075,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.11.5_2,La Paz,Quime,997.15,7.283,0.287,0.0884,0.2496,0.357,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.11.6_2,La Paz,Villa Libertad Licoma,196.95,0.0,0.0,0.0,0.0,0.0,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.12.1_2,La Paz,Combaya,90.57,0.01,0.0,0.0,0.009,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.12.2_2,La Paz,Guanay,3612.35,18.458,0.0956,0.0851,0.2565,0.18,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.12.3_2,La Paz,Mapiri,1500.13,17.581,0.0114,0.1068,0.8845,0.236,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.12.4_2,La Paz,Quiabaya,118.42,0.875,0.1503,0.0683,0.4134,0.251,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.12.5_2,La Paz,Sorata,1902.06,5.052,0.0917,0.0294,0.1062,0.121,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.12.6_2,La Paz,Tacacoma,799.68,4.895,0.0243,0.0637,0.4357,0.136,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.12.7_2,La Paz,Teoponte,1378.78,42.477,0.4644,0.4774,1.6942,0.958,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.12.8_2,La Paz,Tipuani,248.29,3.479,0.0018,0.1341,1.0629,0.256,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.13.1_2,La Paz,Cairoma,685.55,1.452,0.0285,0.0248,0.128,0.059,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.13.2_2,La Paz,Luribay,450.95,0.141,0.0,0.0005,0.0263,0.003,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.13.3_2,La Paz,Malla,350.58,4.912,0.9336,0.0712,0.1941,0.971,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.13.4_2,La Paz,Sapahaqui,815.79,0.12,0.0,0.0002,0.0124,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.13.5_2,La Paz,Yaco,595.55,0.433,0.0,0.0,0.0623,0.007,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.14.1_2,La Paz,Batallas,791.86,10.823,0.6921,0.0803,0.3971,0.764,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.14.2_2,La Paz,Lago Titicaca,154.21,179.518,78.6022,6.2496,14.7605,83.564,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.14.3_2,La Paz,Laja,690.57,3.201,0.0079,0.0284,0.3603,0.06,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.14.4_2,La Paz,Pucarani,1257.14,80.424,0.4436,0.0799,4.9508,0.954,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.14.5_2,La Paz,Puerto Pérez,65.62,12.202,0.1476,0.8087,14.9572,2.153,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.15.1_2,La Paz,Copacabana,177.6,5.196,0.0958,0.2191,2.1887,0.542,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.15.2_2,La Paz,Lago Titicaca,570.38,665.059,98.8326,0.4372,0.5161,95.965,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.15.3_2,La Paz,San Pedro de Tiquina,62.28,3.486,0.6364,1.2016,2.9518,1.708,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.15.4_2,La Paz,Tito Yupanqui,12.92,0.271,0.103,0.2404,1.4539,0.482,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.16.1_2,La Paz,Aucapata,234.45,1.634,0.0415,0.076,0.4787,0.186,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.16.2_2,La Paz,Ayata,748.66,2.125,0.0421,0.0464,0.1544,0.1,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.16.3_2,La Paz,Chuma,618.19,0.649,0.0026,0.0083,0.079,0.023,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.17.1_2,La Paz,Achocalla,178.25,0.253,0.0033,0.019,0.0989,0.029,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.17.2_2,La Paz,El Alto,347.91,4.189,0.6918,0.1276,0.2108,0.755,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.17.3_2,La Paz,Mecapaca,523.71,0.078,0.0,0.0006,0.0121,0.002,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.17.4_2,La Paz,Nuestra Señora de La Paz,2042.23,12.168,0.1973,0.0682,0.2444,0.262,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.17.5_2,La Paz,Palca,736.2,1.3,0.0325,0.0199,0.0987,0.059,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.18.1_2,La Paz,Coripata,692.74,0.888,0.0,0.0107,0.0991,0.027,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.18.2_2,La Paz,Coroico,1091.81,0.809,0.0,0.0003,0.0631,0.007,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.19.1_2,La Paz,Achacachi,746.73,48.239,0.2783,0.1324,5.1167,0.853,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.19.2_2,La Paz,Chua Cocani,81.21,3.292,0.1494,0.3043,3.0153,0.6,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.19.3_2,La Paz,Huarina,182.07,4.071,0.0032,0.0345,1.8752,0.17,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.19.4_2,La Paz,Huatajata,19.54,0.94,0.053,0.0794,3.9831,0.352,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.19.5_2,La Paz,Lago Titicaca,864.04,1008.926,94.9389,0.8487,4.121,93.404,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.19.6_2,La Paz,Santiago de Huata,93.46,6.132,0.2035,0.6643,4.7469,1.099,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.19.7_2,La Paz,Villa Ancoraimes,334.6,5.237,0.0361,0.0449,1.2582,0.166,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.20.1_2,La Paz,Calacoto,3904.74,46.57,0.1071,0.151,0.7627,0.302,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.20.2_2,La Paz,Caquiaviri,1548.84,24.195,0.0066,0.0647,1.2656,0.124,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.20.3_2,La Paz,Charaña,2926.57,4.661,0.001,0.0097,0.1256,0.025,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.20.4_2,La Paz,Comanche,450.17,0.015,0.0,0.0,0.0028,0.0,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.20.5_2,La Paz,Corocoro,1101.96,4.44,0.0337,0.0604,0.2506,0.1,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.20.6_2,La Paz,Nazacara de Pacajes,18.43,3.541,0.0,0.0,16.4388,1.437,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.20.7_2,La Paz,Santiago de Callapa,1192.16,23.106,0.2012,0.4229,1.0346,0.655,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.20.8_2,La Paz,Waldo Ballivian,108.68,0.012,0.0,0.0,0.0095,0.0,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.21.1_2,La Paz,Chulumani,301.9,1.192,0.0,0.0661,0.2719,0.104,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.21.2_2,La Paz,Irupana,1358.93,5.762,0.1355,0.0248,0.2026,0.183,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.21.3_2,La Paz,La Asunta,2832.0,21.44,0.0076,0.0835,0.5568,0.151,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.21.4_2,La Paz,Palos Blancos,3734.93,75.87,0.0298,0.1887,1.5196,0.372,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.4.21.5_2,La Paz,Yanacachi,580.34,2.202,0.0976,0.049,0.1781,0.15,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.1.1_2,Oruro,Challapata,2823.77,604.252,7.6178,3.7274,6.972,10.207,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.1.2_2,Oruro,Santuario de Quillacas,995.57,118.682,2.0493,3.0909,5.0649,4.531,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.2.1_2,Oruro,Choquecota,894.96,0.689,0.0,0.0101,0.0557,0.013,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.2.2_2,Oruro,Corque,3267.03,27.085,0.0332,0.1859,0.4905,0.221,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.3.1_2,Oruro,Caracollo,2374.18,164.69,0.0092,0.0974,5.8301,1.064,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.3.2_2,Oruro,El Choro,1178.8,586.902,0.7035,4.0227,37.8906,8.169,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.3.3_2,Oruro,Oruro,259.06,28.765,0.03,2.264,7.2083,2.707,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.3.4_2,Oruro,Paria,1461.84,0.651,0.0,0.0,0.0381,0.004,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.4.1_2,Oruro,Pampa Aullagas,1096.85,179.951,0.5979,6.7707,6.6755,6.014,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.4.2_2,Oruro,Salinas de Garcí Mendoza,6071.39,859.578,0.2218,2.2815,9.6165,2.556,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.5.1_2,Oruro,Cruz de Machacamarca,529.78,10.928,0.1084,0.1796,1.4777,0.331,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.5.2_2,Oruro,Escara,1335.21,30.751,0.244,0.1766,1.5507,0.529,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.5.3_2,Oruro,Esmeralda,586.07,28.97,0.0342,0.0528,4.1442,0.372,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.5.4_2,Oruro,Huachacalla,20.84,0.003,0.0,0.0,0.0105,0.0,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.5.5_2,Oruro,Yunguyo del Litoral,180.15,0.852,0.0,0.0,0.4047,0.01,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.6.1_2,Oruro,Carangas,227.68,0.001,0.0,0.0,0.0003,0.0,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.6.2_2,Oruro,La Rivera,218.59,0.003,0.0,0.0,0.0013,0.0,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.6.3_2,Oruro,Todos Santos,218.71,0.071,0.0,0.0,0.028,0.004,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.7.1_2,Oruro,Huayllamarca,903.94,1.629,0.003,0.0037,0.1475,0.011,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.8.1_2,Oruro,Huanuni,567.37,0.699,0.0006,0.0046,0.1002,0.015,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.8.2_2,Oruro,Machacamarca,359.28,69.167,3.0654,4.4715,8.9394,7.339,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.9.1_2,Oruro,Antequera,279.61,0.561,0.0,0.0021,0.1695,0.034,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.9.2_2,Oruro,Pazña,946.91,583.7,15.7652,10.0949,26.9057,24.513,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.9.3_2,Oruro,Poopó,690.18,81.292,0.0166,0.0712,9.9932,1.007,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.10.1_2,Oruro,Chipaya,355.98,50.115,0.0023,0.0587,11.9901,1.042,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.10.2_2,Oruro,Coipasa,1888.22,1960.836,19.8734,35.8897,33.135,47.126,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.10.3_2,Oruro,Sabaya,3609.86,58.91,0.1104,0.0301,1.2564,0.221,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.11.1_2,Oruro,Curahuara de Carangas,2866.52,3.022,0.0193,0.0115,0.0594,0.034,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.11.2_2,Oruro,Turco,4722.7,16.071,0.0255,0.0086,0.2572,0.052,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.12.1_2,Oruro,Totora,1379.88,0.813,0.0042,0.0063,0.04,0.013,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.13.1_2,Oruro,Toledo,3198.23,955.575,4.4965,1.2759,19.8007,7.058,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.14.1_2,Oruro,Santiago de Huari,2574.82,286.74,5.7627,1.6261,2.1443,6.22,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.15.1_2,Oruro,Andamarca,2673.89,893.697,12.4687,5.7139,10.4284,16.816,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.15.2_2,Oruro,Belén de Andamarca,1069.29,15.207,0.0027,0.0142,1.2004,0.109,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.5.16.1_2,Oruro,Eucaliptus,366.89,62.354,0.0534,0.1302,14.3612,1.764,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.1.1_2,Pando,Ingavi,5417.63,25.426,0.032,0.0675,0.3099,0.127,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.1.2_2,Pando,Santa Rosa,4404.78,24.3,0.0456,0.0876,0.3385,0.157,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.2.1_2,Pando,Nueva Esperanza,3636.39,42.289,1.314,0.081,0.1046,1.293,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.2.2_2,Pando,Santos Mercado,6592.02,0.09,0.0,0.0,0.0016,0.0,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.2.3_2,Pando,Villa Nueva,2820.81,70.358,1.1547,0.3103,0.6673,1.339,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.3.1_2,Pando,Puerto Gonzalo Moreno,1268.12,156.979,2.3007,1.8125,6.4748,4.186,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.3.2_2,Pando,San Lorenzo,3161.54,211.29,1.4568,0.9145,3.3467,2.353,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.3.3_2,Pando,Sena,7538.35,81.435,0.4383,0.1659,0.3193,0.557,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.4.1_2,Pando,Filadelfia,11758.16,96.483,0.3218,0.0904,0.2895,0.391,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.4.2_2,Pando,Puerto Rico,5252.07,117.862,0.9175,0.2556,0.746,1.116,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.4.3_2,Pando,San Pedro,2635.33,261.882,2.4296,1.3754,4.695,3.856,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.5.1_2,Pando,Bella Flor,5216.54,32.637,0.0059,0.0594,0.4698,0.127,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.5.2_2,Pando,Bolpebra,2437.05,9.904,0.0021,0.0135,0.332,0.054,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.5.3_2,Pando,Cobija,435.19,0.934,0.0,0.0061,0.1775,0.033,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.6.5.4_2,Pando,Porvenir,1070.71,17.6,0.0229,0.1523,1.2306,0.319,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.1.1_2,Potosí,Caripuyo,521.63,0.471,0.0,0.0244,0.0529,0.026,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.1.2_2,Potosí,Sacaca,915.28,0.564,0.0055,0.0057,0.0415,0.014,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.2.1_2,Potosí,Porco,1088.33,2.9,0.0112,0.0527,0.1643,0.079,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.2.2_2,Potosí,Tomave,8155.18,21.33,0.0356,0.024,0.1643,0.077,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.2.3_2,Potosí,Uyuni,7640.84,48.707,0.0019,0.0393,0.5045,0.093,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.3.1_2,Potosí,San Pedro,2213.18,2.431,0.001,0.0056,0.0874,0.018,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.3.2_2,Potosí,Toro Toro,1181.64,3.686,0.0014,0.0401,0.2255,0.063,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.4.1_2,Potosí,Colquechaca,1743.84,1.499,0.0007,0.0019,0.071,0.011,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.4.2_2,Potosí,Ocurí,863.18,0.163,0.0,0.0003,0.016,0.003,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.4.3_2,Potosí,Pocoata,1191.06,3.918,0.0013,0.0434,0.2368,0.072,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.4.4_2,Potosí,Ravelo,1354.96,0.587,0.0,0.0013,0.0357,0.005,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.5.1_2,Potosí,Betanzos,1875.66,8.692,0.0716,0.015,0.3102,0.107,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.5.2_2,Potosí,Chaquí,466.83,1.428,0.0818,0.0553,0.1247,0.126,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.5.3_2,Potosí,Tacobamba,893.06,0.838,0.0,0.0017,0.0786,0.012,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.6.1_2,Potosí,Llica,7277.38,1881.448,0.0721,0.5146,21.5468,4.782,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.6.2_2,Potosí,Tahua,3241.73,2244.334,0.0028,2.7767,56.4848,21.15,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.7.1_2,Potosí,San Agustín,2345.07,2.964,0.0003,0.0019,0.106,0.01,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.8.1_2,Potosí,Acasio,375.5,0.164,0.0,0.0002,0.0373,0.005,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.8.2_2,Potosí,Arampampa,386.48,0.462,0.0,0.0051,0.0973,0.019,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.9.1_2,Potosí,"Caiza ""D""",1319.41,1.669,0.0368,0.0155,0.056,0.052,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.9.2_2,Potosí,Ckochas,2088.85,6.946,0.0011,0.0046,0.279,0.031,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.9.3_2,Potosí,Puna,1478.14,3.843,0.0621,0.0254,0.1352,0.092,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.10.1_2,Potosí,Villazón,2496.8,6.347,0.0065,0.0305,0.1807,0.057,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.11.1_2,Potosí,Cotagaita,6476.75,20.645,0.0106,0.0324,0.2299,0.073,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.11.2_2,Potosí,Vitiche,1617.6,1.64,0.0032,0.0063,0.0774,0.021,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.12.1_2,Potosí,"Colcha ""K""",24071.94,7103.465,0.6167,2.4757,22.175,7.774,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.12.2_2,Potosí,San Pedro de Quemes,4355.22,59.202,0.1433,0.0358,0.9849,0.254,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.13.1_2,Potosí,Chayanta,631.9,1.703,0.0,0.0143,0.2163,0.048,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.13.2_2,Potosí,Chuquihuta Ayllu Jucumani,262.24,0.399,0.0,0.0003,0.13,0.017,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.13.3_2,Potosí,Llallagua,527.83,1.969,0.0161,0.0165,0.2867,0.059,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.13.4_2,Potosí,Uncía,697.57,1.043,0.0486,0.0166,0.0628,0.064,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.14.1_2,Potosí,Atocha,2329.73,5.409,0.0067,0.0372,0.1549,0.059,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.14.2_2,Potosí,Tupiza,6164.23,21.797,0.0108,0.0471,0.2449,0.086,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.15.1_2,Potosí,Mojinete,399.75,1.864,0.0127,0.0528,0.3338,0.109,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.15.2_2,Potosí,San Antonio de Esmoruco,2523.63,35.416,0.4733,0.2387,0.4898,0.678,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.15.3_2,Potosí,San Pablo,13261.42,247.777,0.9387,0.2294,0.432,1.108,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.16.1_2,Potosí,Potosí,1195.9,6.95,0.0931,0.0715,0.3329,0.187,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.16.2_2,Potosí,Tinguipaya,1429.46,2.485,0.0026,0.0288,0.1173,0.041,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.16.3_2,Potosí,Urmiri,1246.19,0.578,0.0001,0.0012,0.0384,0.006,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.7.16.4_2,Potosí,Yocalla,901.47,1.715,0.0074,0.021,0.1345,0.046,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.1.1_2,Santa Cruz,Cotoca,621.17,14.844,0.0001,0.0007,2.0446,0.101,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.1.2_2,Santa Cruz,El Torno,970.15,3.687,0.0,0.0025,0.3228,0.032,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.1.3_2,Santa Cruz,La Guardia,977.91,5.494,0.0007,0.0034,0.4767,0.034,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.1.4_2,Santa Cruz,Porongo,940.05,10.06,0.0001,0.0059,0.9098,0.067,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.1.5_2,Santa Cruz,Santa Cruz de la Sierra,1299.75,32.279,0.0045,0.0376,2.0834,0.168,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.2.1_2,Santa Cruz,San Matías,27084.69,919.731,0.7878,0.097,2.0212,0.964,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.3.1_2,Santa Cruz,Pailón,13767.97,141.939,0.0199,0.2936,0.5688,0.278,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.3.2_2,Santa Cruz,Roboré,7196.08,2.186,0.0,0.0002,0.0258,0.002,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.3.3_2,Santa Cruz,San José,19094.33,10.578,0.0001,0.0003,0.047,0.006,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.4.1_2,Santa Cruz,Boyuibe,1623.81,2.222,0.0,0.0205,0.0966,0.024,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.4.2_2,Santa Cruz,Cabezas,5019.62,135.687,0.0015,0.0053,2.3068,0.176,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.4.3_2,Santa Cruz,Camiri,1006.96,5.563,0.0179,0.1124,0.3426,0.143,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.4.4_2,Santa Cruz,Charagua,70954.13,202.117,0.0001,0.0033,0.2404,0.022,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.4.5_2,Santa Cruz,Cuevo,886.4,1.417,0.0,0.0026,0.1343,0.012,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.4.6_2,Santa Cruz,Gutiérrez,2870.59,15.973,0.0,0.0017,0.4746,0.107,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.4.7_2,Santa Cruz,Lagunillas,1109.35,3.759,0.0031,0.0307,0.2563,0.059,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.5.1_2,Santa Cruz,Mairana,744.0,0.628,0.0,0.0009,0.0714,0.013,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.5.2_2,Santa Cruz,Pampa Grande,1007.04,0.069,0.0001,0.0004,0.0054,0.001,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.5.3_2,Santa Cruz,Quirusillas,287.32,0.067,0.0,0.0069,0.013,0.007,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.5.4_2,Santa Cruz,Samaipata,1926.27,0.645,0.0,0.0003,0.0284,0.003,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.6.1_2,Santa Cruz,El Carmen Rivero Tórrez,10686.89,1.876,0.0,0.0002,0.0148,0.002,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.6.2_2,Santa Cruz,Puerto Quijarro,1426.63,222.356,5.9603,0.6306,6.7528,6.386,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.6.3_2,Santa Cruz,Puerto Suarez,13344.77,1100.679,0.0363,0.0313,6.9922,0.286,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.7.1_2,Santa Cruz,Ascención de Guarayos,9038.69,68.48,0.279,0.0592,0.31,0.327,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.7.2_2,Santa Cruz,El Puente,7948.82,621.316,1.0243,0.781,4.8831,2.162,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.7.3_2,Santa Cruz,Urubicha,16337.45,204.147,0.7829,0.0691,0.217,0.796,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.8.1_2,Santa Cruz,Buena Vista,2730.99,21.292,0.0056,0.0232,0.6384,0.078,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.8.2_2,Santa Cruz,San Carlos,1217.27,33.815,0.0422,0.1981,2.1372,0.407,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.8.3_2,Santa Cruz,San Juan,1586.5,116.774,0.3446,0.1487,5.8053,0.989,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.8.4_2,Santa Cruz,Yapacaní,9617.72,482.301,0.8873,0.2885,3.1154,1.389,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.9.1_2,Santa Cruz,Comarapa,3318.16,11.149,0.0016,0.0233,0.2627,0.047,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.9.2_2,Santa Cruz,Saipina,449.97,0.828,0.0,0.0016,0.1558,0.016,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.10.1_2,Santa Cruz,Concepción,29146.0,19.216,0.0177,0.0048,0.0339,0.022,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.10.2_2,Santa Cruz,Cuatro Cañadas,4458.92,61.173,0.0001,0.1344,1.0396,0.177,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.10.3_2,Santa Cruz,San Antonio de Lomerio,2387.52,2.814,0.0015,0.0096,0.0898,0.016,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.10.4_2,Santa Cruz,San Javier,2273.28,1.999,0.0,0.0123,0.0629,0.018,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.10.5_2,Santa Cruz,San Julián,5061.48,138.934,0.0,0.0007,2.3483,0.104,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.10.6_2,Santa Cruz,San Ramón,504.06,1.849,0.1138,0.0319,0.1683,0.148,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.11.1_2,Santa Cruz,Fernández Alonso,764.71,20.944,0.0,0.0,2.344,0.094,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.11.2_2,Santa Cruz,General Saavedra,534.94,4.24,0.0,0.0,0.6783,0.026,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.11.3_2,Santa Cruz,Mineros,427.25,3.665,0.0,0.0,0.7339,0.03,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.11.4_2,Santa Cruz,Montero,246.83,4.01,0.0,0.0518,1.3384,0.154,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.11.5_2,Santa Cruz,San Pedro,3076.2,110.103,0.1345,0.0513,2.8769,0.281,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.12.1_2,Santa Cruz,Colpa Bélgica,291.85,3.366,0.0,0.0133,0.9737,0.08,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.12.2_2,Santa Cruz,Portachuelo,1110.05,13.816,0.0,0.0044,1.0607,0.068,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.12.3_2,Santa Cruz,Santa Rosa,4093.46,246.743,0.5889,0.1402,4.4289,0.934,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.13.1_2,Santa Cruz,Moromoro,680.5,0.825,0.0008,0.002,0.101,0.015,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.13.2_2,Santa Cruz,Postrervalle,1117.71,1.877,0.0006,0.0122,0.131,0.025,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.13.3_2,Santa Cruz,Pucará,683.52,6.47,0.0,0.0045,0.8057,0.089,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.13.4_2,Santa Cruz,Trigal,400.63,0.015,0.0,0.0,0.0033,0.0,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.13.5_2,Santa Cruz,Vallegrande,3218.05,14.332,0.0017,0.0116,0.368,0.078,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.14.1_2,Santa Cruz,San Ignacio,49395.71,350.34,0.1727,0.0203,0.4137,0.199,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.14.2_2,Santa Cruz,San Miguel,9617.17,28.992,0.0025,0.0262,0.2293,0.047,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.14.3_2,Santa Cruz,San Rafael,9714.97,24.656,0.0432,0.0221,0.1518,0.074,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.15.1_2,Santa Cruz,Okinawa Uno,1033.65,38.124,0.0,0.0026,3.1539,0.124,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.8.15.2_2,Santa Cruz,Warnes,1342.65,5.83,0.0,0.0018,0.3698,0.019,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.1.1_2,Tarija,Bermejo,390.08,28.687,0.0383,0.2321,6.0282,0.855,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.1.2_2,Tarija,Padcaya,4448.47,25.492,0.009,0.0465,0.4353,0.1,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.2.1_2,Tarija,Uriondo,825.68,5.581,0.0023,0.0188,0.5578,0.071,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.2.2_2,Tarija,Yunchará,1846.61,27.855,0.2831,0.258,0.7507,0.533,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.3.1_2,Tarija,Tarija,2064.22,9.56,0.1654,0.0404,0.1907,0.207,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.4.1_2,Tarija,Caraparí,2929.48,7.309,0.0076,0.0201,0.1859,0.043,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.4.2_2,Tarija,Villa Montes,10841.82,199.656,0.0,0.0039,1.5732,0.132,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.4.3_2,Tarija,Yacuiba,3925.1,44.455,0.0022,0.0019,0.9657,0.09,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.5.1_2,Tarija,El Puente,2064.04,12.361,0.0597,0.1619,0.2912,0.221,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.5.2_2,Tarija,San Lorenzo,1978.43,15.512,0.001,0.0237,0.6467,0.112,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17
+BOL.9.6.1_2,Tarija,Entre Ríos,5945.28,39.881,0.0,0.0377,0.5367,0.096,"JRC Global Surface Water v1.4 (Pekel et al. 2016, updated 2021)",2026-05-17

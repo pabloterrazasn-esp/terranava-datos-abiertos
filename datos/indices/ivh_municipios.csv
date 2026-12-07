@@ -1,0 +1,344 @@
+departamento,municipio,dep_norm,mun_norm,ivh,nivel,fecha_calculo
+Beni,Baures,beni,baures,62.4,CRITICO,2026-10-22
+Beni,Exaltación,beni,exaltacion,62.5,CRITICO,2026-10-22
+Beni,Guayaramerín,beni,guayaramerin,50.2,ALTO,2026-10-22
+Beni,Huacaraje,beni,huacaraje,59.3,ALTO,2026-10-22
+Beni,Loreto,beni,loreto,59.0,ALTO,2026-10-22
+Beni,Magdalena,beni,magdalena,62.2,CRITICO,2026-10-22
+Beni,Puerto Menor de Rurrenabaque,beni,puerto-menor-de-rurrenabaque,48.9,ALTO,2026-10-22
+Beni,Puerto Siles,beni,puerto-siles,55.0,ALTO,2026-10-22
+Beni,Reyes,beni,reyes,68.0,CRITICO,2026-10-22
+Beni,Riberalta,beni,riberalta,72.7,CRITICO,2026-10-22
+Beni,San Andrés,beni,san-andres,49.8,ALTO,2026-10-22
+Beni,San Borja,beni,san-borja,58.8,ALTO,2026-10-22
+Beni,San Ignacio,beni,san-ignacio,53.2,ALTO,2026-10-22
+Beni,San Javier,beni,san-javier,51.8,ALTO,2026-10-22
+Beni,San Joaquín,beni,san-joaquin,53.2,ALTO,2026-10-22
+Beni,San Ramón,beni,san-ramon,50.4,ALTO,2026-10-22
+Beni,Santa Ana,beni,santa-ana,54.9,ALTO,2026-10-22
+Beni,Santa Rosa,beni,santa-rosa,49.8,ALTO,2026-10-22
+Beni,TIOC-Territorio Indígena Multiétnico,beni,tioc-territorio-indigena-multietnico,61.7,CRITICO,2026-10-22
+Beni,Trinidad,beni,trinidad,59.6,ALTO,2026-10-22
+Chuquisaca,Alcalá,chuquisaca,alcala,42.7,MEDIO,2026-10-22
+Chuquisaca,Azurduy,chuquisaca,azurduy,51.9,ALTO,2026-10-22
+Chuquisaca,Camargo,chuquisaca,camargo,44.8,MEDIO,2026-10-22
+Chuquisaca,Culpina,chuquisaca,culpina,48.3,ALTO,2026-10-22
+Chuquisaca,El Villar,chuquisaca,el-villar,46.1,ALTO,2026-10-22
+Chuquisaca,Huacareta,chuquisaca,huacareta,45.1,ALTO,2026-10-22
+Chuquisaca,Huacaya (Autonomía Guaraní Chaqueño de Huacaya),chuquisaca,huacaya-(autonomia-guarani-chaqueno-de-huacaya),43.1,MEDIO,2026-10-22
+Chuquisaca,Icla,chuquisaca,icla,45.3,ALTO,2026-10-22
+Chuquisaca,Incahuasi,chuquisaca,incahuasi,53.8,ALTO,2026-10-22
+Chuquisaca,Las Carreras,chuquisaca,las-carreras,49.4,ALTO,2026-10-22
+Chuquisaca,Macharetí,chuquisaca,machareti,42.6,MEDIO,2026-10-22
+Chuquisaca,Mojocoya,chuquisaca,mojocoya,45.2,ALTO,2026-10-22
+Chuquisaca,Monteagudo,chuquisaca,monteagudo,44.5,MEDIO,2026-10-22
+Chuquisaca,Padilla,chuquisaca,padilla,44.6,MEDIO,2026-10-22
+Chuquisaca,Poroma,chuquisaca,poroma,53.5,ALTO,2026-10-22
+Chuquisaca,Presto,chuquisaca,presto,47.2,ALTO,2026-10-22
+Chuquisaca,San Lucas,chuquisaca,san-lucas,51.1,ALTO,2026-10-22
+Chuquisaca,Sopachuy,chuquisaca,sopachuy,49.1,ALTO,2026-10-22
+Chuquisaca,Sucre,chuquisaca,sucre,42.6,MEDIO,2026-10-22
+Chuquisaca,Tarabuco,chuquisaca,tarabuco,45.7,ALTO,2026-10-22
+Chuquisaca,Tarvita,chuquisaca,tarvita,48.2,ALTO,2026-10-22
+Chuquisaca,Tomina,chuquisaca,tomina,43.7,MEDIO,2026-10-22
+Chuquisaca,Villa Abecia,chuquisaca,villa-abecia,44.2,MEDIO,2026-10-22
+Chuquisaca,Villa Charcas,chuquisaca,villa-charcas,51.4,ALTO,2026-10-22
+Chuquisaca,Villa Serrano,chuquisaca,villa-serrano,43.7,MEDIO,2026-10-22
+Chuquisaca,Villa Vaca Guzmán,chuquisaca,villa-vaca-guzman,44.5,MEDIO,2026-10-22
+Chuquisaca,Yamparáez,chuquisaca,yamparaez,49.7,ALTO,2026-10-22
+Chuquisaca,Yotala,chuquisaca,yotala,44.9,MEDIO,2026-10-22
+Chuquisaca,Zudáñez,chuquisaca,zudanez,45.3,ALTO,2026-10-22
+Cochabamba,Aiquile,cochabamba,aiquile,27.3,BAJO,2026-10-22
+Cochabamba,Alalay,cochabamba,alalay,32.3,MEDIO,2026-10-22
+Cochabamba,Anzaldo,cochabamba,anzaldo,29.7,BAJO,2026-10-22
+Cochabamba,Arani,cochabamba,arani,24.0,BAJO,2026-10-22
+Cochabamba,Arbieto,cochabamba,arbieto,45.5,ALTO,2026-10-22
+Cochabamba,Arque,cochabamba,arque,32.9,MEDIO,2026-10-22
+Cochabamba,Ayopaya,cochabamba,ayopaya,31.3,MEDIO,2026-10-22
+Cochabamba,Bolívar,cochabamba,bolivar,27.6,BAJO,2026-10-22
+Cochabamba,Capinota,cochabamba,capinota,26.7,BAJO,2026-10-22
+Cochabamba,Chimoré,cochabamba,chimore,30.1,MEDIO,2026-10-22
+Cochabamba,Cliza,cochabamba,cliza,22.2,BAJO,2026-10-22
+Cochabamba,Cocapata,cochabamba,cocapata,41.7,MEDIO,2026-10-22
+Cochabamba,Cochabamba,cochabamba,cochabamba,32.3,MEDIO,2026-10-22
+Cochabamba,Colcapirhua,cochabamba,colcapirhua,27.8,BAJO,2026-10-22
+Cochabamba,Colomi,cochabamba,colomi,28.2,BAJO,2026-10-22
+Cochabamba,Entre Ríos,cochabamba,entre-rios,27.4,BAJO,2026-10-22
+Cochabamba,Mizque,cochabamba,mizque,27.1,BAJO,2026-10-22
+Cochabamba,Morochata,cochabamba,morochata,28.8,BAJO,2026-10-22
+Cochabamba,Omereque,cochabamba,omereque,25.1,BAJO,2026-10-22
+Cochabamba,Pasorapa,cochabamba,pasorapa,26.3,BAJO,2026-10-22
+Cochabamba,Pocona,cochabamba,pocona,27.8,BAJO,2026-10-22
+Cochabamba,Pojo,cochabamba,pojo,34.1,MEDIO,2026-10-22
+Cochabamba,Puerto Villarroel,cochabamba,puerto-villarroel,29.0,BAJO,2026-10-22
+Cochabamba,Punata,cochabamba,punata,28.2,BAJO,2026-10-22
+Cochabamba,Quillacollo,cochabamba,quillacollo,28.6,BAJO,2026-10-22
+Cochabamba,Sacaba,cochabamba,sacaba,31.3,MEDIO,2026-10-22
+Cochabamba,Sacabamba,cochabamba,sacabamba,32.2,MEDIO,2026-10-22
+Cochabamba,San Benito,cochabamba,san-benito,25.4,BAJO,2026-10-22
+Cochabamba,Santiváñez,cochabamba,santivanez,24.9,BAJO,2026-10-22
+Cochabamba,Shinahota,cochabamba,shinahota,27.0,BAJO,2026-10-22
+Cochabamba,Sicaya,cochabamba,sicaya,25.3,BAJO,2026-10-22
+Cochabamba,Sipesipe,cochabamba,sipesipe,26.9,BAJO,2026-10-22
+Cochabamba,TIOC-Raqaypampa,cochabamba,tioc-raqaypampa,41.5,MEDIO,2026-10-22
+Cochabamba,Tacachi,cochabamba,tacachi,23.6,BAJO,2026-10-22
+Cochabamba,Tacopaya,cochabamba,tacopaya,26.8,BAJO,2026-10-22
+Cochabamba,Tapacarí,cochabamba,tapacari,32.2,MEDIO,2026-10-22
+Cochabamba,Tarata,cochabamba,tarata,27.3,BAJO,2026-10-22
+Cochabamba,Tiquipaya,cochabamba,tiquipaya,28.4,BAJO,2026-10-22
+Cochabamba,Tiraque,cochabamba,tiraque,26.3,BAJO,2026-10-22
+Cochabamba,Toco,cochabamba,toco,23.9,BAJO,2026-10-22
+Cochabamba,Tolata,cochabamba,tolata,31.0,MEDIO,2026-10-22
+Cochabamba,Totora,cochabamba,totora,32.2,MEDIO,2026-10-22
+Cochabamba,Vacas,cochabamba,vacas,26.3,BAJO,2026-10-22
+Cochabamba,Vila Vila,cochabamba,vila-vila,37.9,MEDIO,2026-10-22
+Cochabamba,Villa Gualberto Villarroel,cochabamba,villa-gualberto-villarroel,25.8,BAJO,2026-10-22
+Cochabamba,Villa Rivero,cochabamba,villa-rivero,23.9,BAJO,2026-10-22
+Cochabamba,Villa Tunari,cochabamba,villa-tunari,34.3,MEDIO,2026-10-22
+Cochabamba,Vinto,cochabamba,vinto,28.0,BAJO,2026-10-22
+La Paz,Achacachi,la-paz,achacachi,21.4,BAJO,2026-10-22
+La Paz,Achocalla,la-paz,achocalla,27.5,BAJO,2026-10-22
+La Paz,Alto Beni,la-paz,alto-beni,28.4,BAJO,2026-10-22
+La Paz,Apolo,la-paz,apolo,22.2,BAJO,2026-10-22
+La Paz,Aucapata,la-paz,aucapata,21.9,BAJO,2026-10-22
+La Paz,Ayata,la-paz,ayata,24.4,BAJO,2026-10-22
+La Paz,Ayo Ayo,la-paz,ayo-ayo,30.7,MEDIO,2026-10-22
+La Paz,Batallas,la-paz,batallas,25.1,BAJO,2026-10-22
+La Paz,Cairoma,la-paz,cairoma,25.2,BAJO,2026-10-22
+La Paz,Cajuata,la-paz,cajuata,19.8,BAJO,2026-10-22
+La Paz,Calacoto,la-paz,calacoto,32.1,MEDIO,2026-10-22
+La Paz,Calamarca,la-paz,calamarca,23.4,BAJO,2026-10-22
+La Paz,Caquiaviri,la-paz,caquiaviri,27.2,BAJO,2026-10-22
+La Paz,Caranavi,la-paz,caranavi,24.8,BAJO,2026-10-22
+La Paz,Catacora,la-paz,catacora,28.9,BAJO,2026-10-22
+La Paz,Chacarilla,la-paz,chacarilla,28.5,BAJO,2026-10-22
+La Paz,Charazani,la-paz,charazani,23.0,BAJO,2026-10-22
+La Paz,Charaña,la-paz,charana,33.8,MEDIO,2026-10-22
+La Paz,Chua Cocani,la-paz,chua-cocani,19.2,BAJO,2026-10-22
+La Paz,Chulumani,la-paz,chulumani,21.7,BAJO,2026-10-22
+La Paz,Chuma,la-paz,chuma,19.8,BAJO,2026-10-22
+La Paz,Collana,la-paz,collana,22.0,BAJO,2026-10-22
+La Paz,Colquencha,la-paz,colquencha,22.5,BAJO,2026-10-22
+La Paz,Colquiri,la-paz,colquiri,22.3,BAJO,2026-10-22
+La Paz,Comanche,la-paz,comanche,24.4,BAJO,2026-10-22
+La Paz,Combaya,la-paz,combaya,19.8,BAJO,2026-10-22
+La Paz,Copacabana,la-paz,copacabana,21.0,BAJO,2026-10-22
+La Paz,Coripata,la-paz,coripata,20.3,BAJO,2026-10-22
+La Paz,Corocoro,la-paz,corocoro,29.8,BAJO,2026-10-22
+La Paz,Coroico,la-paz,coroico,22.7,BAJO,2026-10-22
+La Paz,Curva,la-paz,curva,24.5,BAJO,2026-10-22
+La Paz,Desaguadero,la-paz,desaguadero,18.0,BAJO,2026-10-22
+La Paz,El Alto,la-paz,el-alto,17.2,BAJO,2026-10-22
+La Paz,Escoma,la-paz,escoma,24.8,BAJO,2026-10-22
+La Paz,Guanay,la-paz,guanay,23.3,BAJO,2026-10-22
+La Paz,Huarina,la-paz,huarina,23.6,BAJO,2026-10-22
+La Paz,Huatajata,la-paz,huatajata,19.1,BAJO,2026-10-22
+La Paz,Humanata,la-paz,humanata,26.9,BAJO,2026-10-22
+La Paz,Ichoca,la-paz,ichoca,35.6,MEDIO,2026-10-22
+La Paz,Inquisivi,la-paz,inquisivi,29.6,BAJO,2026-10-22
+La Paz,Irupana,la-paz,irupana,26.5,BAJO,2026-10-22
+La Paz,Ixiamas,la-paz,ixiamas,28.9,BAJO,2026-10-22
+La Paz,Jesús de Machaka,la-paz,jesus-de-machaka,24.2,BAJO,2026-10-22
+La Paz,La (Marka) San Andrés de Machaca,la-paz,la-(marka)-san-andres-de-machaca,30.1,MEDIO,2026-10-22
+La Paz,La Asunta,la-paz,la-asunta,27.3,BAJO,2026-10-22
+La Paz,Laja,la-paz,laja,22.1,BAJO,2026-10-22
+La Paz,Luribay,la-paz,luribay,20.1,BAJO,2026-10-22
+La Paz,Malla,la-paz,malla,22.7,BAJO,2026-10-22
+La Paz,Mapiri,la-paz,mapiri,19.9,BAJO,2026-10-22
+La Paz,Mecapaca,la-paz,mecapaca,20.6,BAJO,2026-10-22
+La Paz,Mocomoco,la-paz,mocomoco,20.7,BAJO,2026-10-22
+La Paz,Nazacara de Pacajes,la-paz,nazacara-de-pacajes,26.0,BAJO,2026-10-22
+La Paz,Nuestra Señora de La Paz,la-paz,nuestra-senora-de-la-paz,17.6,BAJO,2026-10-22
+La Paz,Palca,la-paz,palca,27.4,BAJO,2026-10-22
+La Paz,Palos Blancos,la-paz,palos-blancos,24.9,BAJO,2026-10-22
+La Paz,Papel Pampa,la-paz,papel-pampa,26.2,BAJO,2026-10-22
+La Paz,Patacamaya,la-paz,patacamaya,21.6,BAJO,2026-10-22
+La Paz,Pelechuco,la-paz,pelechuco,26.1,BAJO,2026-10-22
+La Paz,Pucarani,la-paz,pucarani,24.2,BAJO,2026-10-22
+La Paz,Puerto Acosta,la-paz,puerto-acosta,25.6,BAJO,2026-10-22
+La Paz,Puerto Mayor de Carabuco,la-paz,puerto-mayor-de-carabuco,22.9,BAJO,2026-10-22
+La Paz,Puerto Mayor de Guaqui,la-paz,puerto-mayor-de-guaqui,19.3,BAJO,2026-10-22
+La Paz,Puerto Pérez,la-paz,puerto-perez,24.8,BAJO,2026-10-22
+La Paz,Quiabaya,la-paz,quiabaya,25.4,BAJO,2026-10-22
+La Paz,Quime,la-paz,quime,21.6,BAJO,2026-10-22
+La Paz,San Buenaventura,la-paz,san-buenaventura,19.0,BAJO,2026-10-22
+La Paz,San Pedro de Curahuara,la-paz,san-pedro-de-curahuara,28.2,BAJO,2026-10-22
+La Paz,San Pedro de Tiquina,la-paz,san-pedro-de-tiquina,20.5,BAJO,2026-10-22
+La Paz,Santiago de Callapa,la-paz,santiago-de-callapa,34.5,MEDIO,2026-10-22
+La Paz,Santiago de Huata,la-paz,santiago-de-huata,20.5,BAJO,2026-10-22
+La Paz,Santiago de Machaca,la-paz,santiago-de-machaca,30.3,MEDIO,2026-10-22
+La Paz,Sapahaqui,la-paz,sapahaqui,21.9,BAJO,2026-10-22
+La Paz,Sicasica,la-paz,sicasica,24.9,BAJO,2026-10-22
+La Paz,Sorata,la-paz,sorata,24.8,BAJO,2026-10-22
+La Paz,Tacacoma,la-paz,tacacoma,32.5,MEDIO,2026-10-22
+La Paz,Taraco,la-paz,taraco,21.0,BAJO,2026-10-22
+La Paz,Teoponte,la-paz,teoponte,26.6,BAJO,2026-10-22
+La Paz,Tiahuanacu,la-paz,tiahuanacu,25.8,BAJO,2026-10-22
+La Paz,Tipuani,la-paz,tipuani,28.5,BAJO,2026-10-22
+La Paz,Tito Yupanqui,la-paz,tito-yupanqui,22.5,BAJO,2026-10-22
+La Paz,Umala,la-paz,umala,25.1,BAJO,2026-10-22
+La Paz,Viacha,la-paz,viacha,19.6,BAJO,2026-10-22
+La Paz,Villa Ancoraimes,la-paz,villa-ancoraimes,22.4,BAJO,2026-10-22
+La Paz,Villa Libertad Licoma,la-paz,villa-libertad-licoma,22.6,BAJO,2026-10-22
+La Paz,Waldo Ballivián,la-paz,waldo-ballivian,23.0,BAJO,2026-10-22
+La Paz,Yaco,la-paz,yaco,26.3,BAJO,2026-10-22
+La Paz,Yanacachi,la-paz,yanacachi,21.2,BAJO,2026-10-22
+Oruro,Andamarca,oruro,andamarca,48.1,ALTO,2026-10-22
+Oruro,Antequera,oruro,antequera,39.7,MEDIO,2026-10-22
+Oruro,Belén de Andamarca,oruro,belen-de-andamarca,43.2,MEDIO,2026-10-22
+Oruro,Caracollo,oruro,caracollo,45.7,ALTO,2026-10-22
+Oruro,Carangas,oruro,carangas,41.2,MEDIO,2026-10-22
+Oruro,Challapata,oruro,challapata,41.9,MEDIO,2026-10-22
+Oruro,Choquecota,oruro,choquecota,57.1,ALTO,2026-10-22
+Oruro,Coipasa,oruro,coipasa,39.1,MEDIO,2026-10-22
+Oruro,Corque,oruro,corque,51.0,ALTO,2026-10-22
+Oruro,Cruz de Machacamarca,oruro,cruz-de-machacamarca,39.8,MEDIO,2026-10-22
+Oruro,Curahuara de Carangas,oruro,curahuara-de-carangas,47.2,ALTO,2026-10-22
+Oruro,El Choro,oruro,el-choro,55.1,ALTO,2026-10-22
+Oruro,Escara,oruro,escara,43.0,MEDIO,2026-10-22
+Oruro,Esmeralda,oruro,esmeralda,37.4,MEDIO,2026-10-22
+Oruro,Eucaliptus,oruro,eucaliptus,42.6,MEDIO,2026-10-22
+Oruro,Huachacalla,oruro,huachacalla,36.3,MEDIO,2026-10-22
+Oruro,Huanuni,oruro,huanuni,36.9,MEDIO,2026-10-22
+Oruro,La Rivera,oruro,la-rivera,47.6,ALTO,2026-10-22
+Oruro,Machacamarca,oruro,machacamarca,38.8,MEDIO,2026-10-22
+Oruro,Oruro,oruro,oruro,36.1,MEDIO,2026-10-22
+Oruro,Pampa Aullagas,oruro,pampa-aullagas,46.4,ALTO,2026-10-22
+Oruro,Paria,oruro,paria,40.2,MEDIO,2026-10-22
+Oruro,Pazña,oruro,pazna,43.0,MEDIO,2026-10-22
+Oruro,Poopó,oruro,poopo,39.7,MEDIO,2026-10-22
+Oruro,Sabaya,oruro,sabaya,40.2,MEDIO,2026-10-22
+Oruro,Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas),oruro,salinas-de-garci-mendoza-(autonomia-indigena-originario-campesina-de-salinas),42.3,MEDIO,2026-10-22
+Oruro,Santiago de Huari,oruro,santiago-de-huari,42.1,MEDIO,2026-10-22
+Oruro,Santiago de Huayllamarca,oruro,santiago-de-huayllamarca,47.3,ALTO,2026-10-22
+Oruro,Santuario de Quillacas,oruro,santuario-de-quillacas,45.1,ALTO,2026-10-22
+Oruro,Todos Santos,oruro,todos-santos,44.9,MEDIO,2026-10-22
+Oruro,Toledo,oruro,toledo,49.5,ALTO,2026-10-22
+Oruro,Totora,oruro,totora,50.9,ALTO,2026-10-22
+Oruro,Turco,oruro,turco,50.7,ALTO,2026-10-22
+Oruro,Uru Chipaya (Nación Originaria Uru Chipaya),oruro,uru-chipaya-(nacion-originaria-uru-chipaya),51.7,ALTO,2026-10-22
+Oruro,Yunguyo del Litoral,oruro,yunguyo-del-litoral,35.6,MEDIO,2026-10-22
+Pando,Bella Flor,pando,bella-flor,41.1,MEDIO,2026-10-22
+Pando,Bolpebra,pando,bolpebra,43.2,MEDIO,2026-10-22
+Pando,Cobija,pando,cobija,36.4,MEDIO,2026-10-22
+Pando,Filadelfia,pando,filadelfia,45.0,ALTO,2026-10-22
+Pando,Ingavi,pando,ingavi,57.0,ALTO,2026-10-22
+Pando,Nueva Esperanza,pando,nueva-esperanza,57.7,ALTO,2026-10-22
+Pando,Porvenir,pando,porvenir,35.0,MEDIO,2026-10-22
+Pando,Puerto Gonzalo Moreno,pando,puerto-gonzalo-moreno,51.5,ALTO,2026-10-22
+Pando,Puerto Rico,pando,puerto-rico,40.7,MEDIO,2026-10-22
+Pando,San Lorenzo,pando,san-lorenzo,53.0,ALTO,2026-10-22
+Pando,San Pedro,pando,san-pedro,59.1,ALTO,2026-10-22
+Pando,Santa Rosa,pando,santa-rosa,46.5,ALTO,2026-10-22
+Pando,Santos Mercado,pando,santos-mercado,57.3,ALTO,2026-10-22
+Pando,Sena,pando,sena,54.5,ALTO,2026-10-22
+Pando,Villa Nueva,pando,villa-nueva,53.2,ALTO,2026-10-22
+Potosí,Acasio,potosí,acasio,47.8,ALTO,2026-10-22
+Potosí,Arampampa,potosí,arampampa,48.4,ALTO,2026-10-22
+Potosí,Atocha,potosí,atocha,46.0,ALTO,2026-10-22
+Potosí,Betanzos,potosí,betanzos,51.7,ALTO,2026-10-22
+Potosí,"Caiza ""D""",potosí,"caiza-""d""",50.6,ALTO,2026-10-22
+Potosí,Caripuyo,potosí,caripuyo,47.5,ALTO,2026-10-22
+Potosí,Chaquí,potosí,chaqui,50.7,ALTO,2026-10-22
+Potosí,Chayanta,potosí,chayanta,45.5,ALTO,2026-10-22
+Potosí,Chuquihuta Ayllu Jucumani,potosí,chuquihuta-ayllu-jucumani,49.6,ALTO,2026-10-22
+Potosí,Ckochas,potosí,ckochas,60.0,CRITICO,2026-10-22
+Potosí,"Colcha ""K""",potosí,"colcha-""k""",47.1,ALTO,2026-10-22
+Potosí,Colquechaca,potosí,colquechaca,53.1,ALTO,2026-10-22
+Potosí,Cotagaita,potosí,cotagaita,53.1,ALTO,2026-10-22
+Potosí,Llallagua,potosí,llallagua,45.5,ALTO,2026-10-22
+Potosí,Llica,potosí,llica,46.3,ALTO,2026-10-22
+Potosí,Mojinete,potosí,mojinete,56.3,ALTO,2026-10-22
+Potosí,Ocurí,potosí,ocuri,54.8,ALTO,2026-10-22
+Potosí,Pocoata,potosí,pocoata,51.1,ALTO,2026-10-22
+Potosí,Porco,potosí,porco,48.3,ALTO,2026-10-22
+Potosí,Potosí,potosí,potosi,45.4,ALTO,2026-10-22
+Potosí,Puna,potosí,puna,50.4,ALTO,2026-10-22
+Potosí,Ravelo,potosí,ravelo,51.9,ALTO,2026-10-22
+Potosí,Sacaca,potosí,sacaca,47.9,ALTO,2026-10-22
+Potosí,San Agustín,potosí,san-agustin,47.4,ALTO,2026-10-22
+Potosí,San Antonio de Esmoruco,potosí,san-antonio-de-esmoruco,48.0,ALTO,2026-10-22
+Potosí,San Pablo,potosí,san-pablo,52.9,ALTO,2026-10-22
+Potosí,San Pedro,potosí,san-pedro,56.2,ALTO,2026-10-22
+Potosí,San Pedro de Macha,potosí,san-pedro-de-macha,52.4,ALTO,2026-10-22
+Potosí,San Pedro de Quemes,potosí,san-pedro-de-quemes,47.3,ALTO,2026-10-22
+Potosí,TIOC-Jatun Ayllu Yura,potosí,tioc-jatun-ayllu-yura,54.3,ALTO,2026-10-22
+Potosí,Tacobamba,potosí,tacobamba,57.6,ALTO,2026-10-22
+Potosí,Tahua,potosí,tahua,49.9,ALTO,2026-10-22
+Potosí,Tinguipaya,potosí,tinguipaya,53.9,ALTO,2026-10-22
+Potosí,Tomave,potosí,tomave,55.8,ALTO,2026-10-22
+Potosí,Toro Toro,potosí,toro-toro,52.6,ALTO,2026-10-22
+Potosí,Tupiza,potosí,tupiza,47.3,ALTO,2026-10-22
+Potosí,Uncía,potosí,uncia,48.2,ALTO,2026-10-22
+Potosí,Urmiri,potosí,urmiri,57.0,ALTO,2026-10-22
+Potosí,Uyuni,potosí,uyuni,48.2,ALTO,2026-10-22
+Potosí,Villazón,potosí,villazon,47.1,ALTO,2026-10-22
+Potosí,Vitichi,potosí,vitichi,49.5,ALTO,2026-10-22
+Potosí,Yocalla,potosí,yocalla,47.7,ALTO,2026-10-22
+Santa Cruz,Ascención de Guarayos,santa-cruz,ascencion-de-guarayos,19.2,BAJO,2026-10-22
+Santa Cruz,Boyuibe,santa-cruz,boyuibe,10.7,BAJO,2026-10-22
+Santa Cruz,Buena Vista,santa-cruz,buena-vista,11.5,BAJO,2026-10-22
+Santa Cruz,Cabezas,santa-cruz,cabezas,11.6,BAJO,2026-10-22
+Santa Cruz,Camiri,santa-cruz,camiri,10.7,BAJO,2026-10-22
+Santa Cruz,Charagua (Autonomía Guaraní Charagua Iyambae),santa-cruz,charagua-(autonomia-guarani-charagua-iyambae),11.4,BAJO,2026-10-22
+Santa Cruz,Colpa Bélgica,santa-cruz,colpa-belgica,11.3,BAJO,2026-10-22
+Santa Cruz,Comarapa,santa-cruz,comarapa,17.6,BAJO,2026-10-22
+Santa Cruz,Concepción,santa-cruz,concepcion,17.2,BAJO,2026-10-22
+Santa Cruz,Cotoca,santa-cruz,cotoca,11.9,BAJO,2026-10-22
+Santa Cruz,Cuatro Cañadas,santa-cruz,cuatro-canadas,10.7,BAJO,2026-10-22
+Santa Cruz,Cuevo,santa-cruz,cuevo,10.9,BAJO,2026-10-22
+Santa Cruz,El Carmen Rivero Tórrez,santa-cruz,el-carmen-rivero-torrez,13.2,BAJO,2026-10-22
+Santa Cruz,El Puente,santa-cruz,el-puente,15.1,BAJO,2026-10-22
+Santa Cruz,El Torno,santa-cruz,el-torno,10.5,BAJO,2026-10-22
+Santa Cruz,Fernández Alonso,santa-cruz,fernandez-alonso,10.8,BAJO,2026-10-22
+Santa Cruz,General Saavedra,santa-cruz,general-saavedra,10.9,BAJO,2026-10-22
+Santa Cruz,Gutiérrez (Autonomía Indígena Kereimba Iyaambae),santa-cruz,gutierrez-(autonomia-indigena-kereimba-iyaambae),14.2,BAJO,2026-10-22
+Santa Cruz,La Guardia,santa-cruz,la-guardia,10.2,BAJO,2026-10-22
+Santa Cruz,Lagunillas,santa-cruz,lagunillas,13.7,BAJO,2026-10-22
+Santa Cruz,Mairana,santa-cruz,mairana,11.7,BAJO,2026-10-22
+Santa Cruz,Mineros,santa-cruz,mineros,10.4,BAJO,2026-10-22
+Santa Cruz,Montero,santa-cruz,montero,11.3,BAJO,2026-10-22
+Santa Cruz,Moromoro,santa-cruz,moromoro,13.5,BAJO,2026-10-22
+Santa Cruz,Okinawa Uno,santa-cruz,okinawa-uno,10.0,BAJO,2026-10-22
+Santa Cruz,Pailón,santa-cruz,pailon,11.7,BAJO,2026-10-22
+Santa Cruz,Pampagrande,santa-cruz,pampagrande,11.0,BAJO,2026-10-22
+Santa Cruz,Porongo,santa-cruz,porongo,11.7,BAJO,2026-10-22
+Santa Cruz,Portachuelo,santa-cruz,portachuelo,11.1,BAJO,2026-10-22
+Santa Cruz,Postrervalle,santa-cruz,postrervalle,16.7,BAJO,2026-10-22
+Santa Cruz,Pucará,santa-cruz,pucara,12.1,BAJO,2026-10-22
+Santa Cruz,Puerto Quijarro,santa-cruz,puerto-quijarro,10.6,BAJO,2026-10-22
+Santa Cruz,Puerto Suárez,santa-cruz,puerto-suarez,10.9,BAJO,2026-10-22
+Santa Cruz,Quirusillas,santa-cruz,quirusillas,12.2,BAJO,2026-10-22
+Santa Cruz,Roboré,santa-cruz,robore,11.3,BAJO,2026-10-22
+Santa Cruz,Saipina,santa-cruz,saipina,12.8,BAJO,2026-10-22
+Santa Cruz,Samaipata,santa-cruz,samaipata,12.7,BAJO,2026-10-22
+Santa Cruz,San Antonio de Lomerio,santa-cruz,san-antonio-de-lomerio,11.5,BAJO,2026-10-22
+Santa Cruz,San Carlos,santa-cruz,san-carlos,11.3,BAJO,2026-10-22
+Santa Cruz,San Ignacio,santa-cruz,san-ignacio,13.1,BAJO,2026-10-22
+Santa Cruz,San Javier,santa-cruz,san-javier,13.4,BAJO,2026-10-22
+Santa Cruz,San José,santa-cruz,san-jose,11.8,BAJO,2026-10-22
+Santa Cruz,San Juan,santa-cruz,san-juan,13.7,BAJO,2026-10-22
+Santa Cruz,San Julián,santa-cruz,san-julian,10.8,BAJO,2026-10-22
+Santa Cruz,San Matías,santa-cruz,san-matias,18.4,BAJO,2026-10-22
+Santa Cruz,San Miguel,santa-cruz,san-miguel,13.8,BAJO,2026-10-22
+Santa Cruz,San Pedro,santa-cruz,san-pedro,11.0,BAJO,2026-10-22
+Santa Cruz,San Rafael,santa-cruz,san-rafael,12.6,BAJO,2026-10-22
+Santa Cruz,San Ramón,santa-cruz,san-ramon,11.0,BAJO,2026-10-22
+Santa Cruz,Santa Cruz de la Sierra,santa-cruz,santa-cruz-de-la-sierra,9.8,BAJO,2026-10-22
+Santa Cruz,Santa Rosa,santa-cruz,santa-rosa,12.3,BAJO,2026-10-22
+Santa Cruz,Trigal,santa-cruz,trigal,11.1,BAJO,2026-10-22
+Santa Cruz,Urubichá,santa-cruz,urubicha,16.2,BAJO,2026-10-22
+Santa Cruz,Vallegrande,santa-cruz,vallegrande,11.5,BAJO,2026-10-22
+Santa Cruz,Warnes,santa-cruz,warnes,10.4,BAJO,2026-10-22
+Santa Cruz,Yapacaní,santa-cruz,yapacani,14.8,BAJO,2026-10-22
+Tarija,Bermejo,tarija,bermejo,34.7,MEDIO,2026-10-22
+Tarija,Caraparí,tarija,carapari,35.5,MEDIO,2026-10-22
+Tarija,El Puente,tarija,el-puente,35.8,MEDIO,2026-10-22
+Tarija,Entre Ríos,tarija,entre-rios,35.9,MEDIO,2026-10-22
+Tarija,Padcaya,tarija,padcaya,36.6,MEDIO,2026-10-22
+Tarija,San Lorenzo,tarija,san-lorenzo,36.0,MEDIO,2026-10-22
+Tarija,Tarija,tarija,tarija,34.5,MEDIO,2026-10-22
+Tarija,Uriondo,tarija,uriondo,35.2,MEDIO,2026-10-22
+Tarija,Villa Montes,tarija,villa-montes,34.5,MEDIO,2026-10-22
+Tarija,Yacuiba,tarija,yacuiba,34.1,MEDIO,2026-10-22
+Tarija,Yunchará,tarija,yunchara,36.8,MEDIO,2026-10-22

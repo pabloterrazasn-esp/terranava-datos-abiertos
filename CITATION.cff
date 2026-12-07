@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Si utiliza estos datos, cítelos así."
+title: "TerraNava · Datos abiertos de agua y clima de Bolivia"
+abstract: >-
+  Datos de agua, clima, sequía y territorio de los 343 municipios de Bolivia, con el
+  Índice de Vulnerabilidad Hídrica (IVH v4.1), índices SPI y SPEI y conjuntos de datos
+  abiertos de terceros. CSV y Parquet; fuente y licencia por tabla en catalogo.csv.
+type: dataset
+authors:
+  - family-names: "Terrazas Nava"
+    given-names: "Pablo Arturo"
+    affiliation: "Investigador independiente"
+    orcid: "https://orcid.org/0009-0008-1735-862X"
+version: "1.0"
+date-released: "2026-12-07"
+license: CC-BY-4.0
+repository-code: "https://github.com/pabloterrazasn-esp/terranava-datos-abiertos"
+keywords:
+  - Bolivia
+  - agua
+  - sequía
+  - vulnerabilidad hídrica
+  - datos abiertos

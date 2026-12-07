@@ -1,0 +1,55 @@
+departamento,init_year,init_month,lead_month,pronostico_año,pronostico_mes,pron_pcp_mm,pron_temp_c,pcp_ensemble_p25,pcp_ensemble_p75,prob_deficit,prob_normal,prob_exceso,categoria,pcp_bruto_mm,temp_bruta_c,metodo
+Beni,2026,10,1,2026,10,116.26,27.77,97.46,132.57,41.2,35.3,23.5,DÉFICIT,156.06,27.4,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Beni,2026,10,2,2026,11,152.89,27.82,123.53,176.45,49.0,39.2,11.8,DÉFICIT,195.76,27.73,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Beni,2026,10,3,2026,12,206.32,27.72,167.31,238.73,64.7,19.6,15.7,DÉFICIT,250.8,27.63,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Beni,2026,10,4,2027,1,278.84,27.64,235.34,316.18,39.2,17.7,43.1,EXCESO,306.75,27.61,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Beni,2026,10,5,2027,2,270.4,27.34,241.13,304.68,23.5,33.4,43.1,EXCESO,316.16,27.5,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Beni,2026,10,6,2027,3,224.55,27.42,194.53,249.9,41.2,27.4,31.4,DÉFICIT,235.95,27.29,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Chuquisaca,2026,10,1,2026,10,35.13,18.22,31.14,37.34,21.6,47.0,31.4,NORMAL,90.97,17.84,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Chuquisaca,2026,10,2,2026,11,59.74,19.3,48.89,72.02,43.1,25.5,31.4,DÉFICIT,134.19,19.55,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Chuquisaca,2026,10,3,2026,12,105.96,19.97,91.58,111.59,72.5,17.7,9.8,DÉFICIT,171.53,20.32,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Chuquisaca,2026,10,4,2027,1,117.45,19.95,102.8,133.0,43.1,41.2,15.7,DÉFICIT,210.23,20.51,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Chuquisaca,2026,10,5,2027,2,116.74,19.36,97.36,127.09,45.1,37.3,17.6,DÉFICIT,193.19,20.05,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Chuquisaca,2026,10,6,2027,3,85.83,18.98,70.94,93.96,52.9,39.3,7.8,DÉFICIT,128.79,19.25,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Cochabamba,2026,10,1,2026,10,83.64,18.22,68.21,95.35,43.1,17.7,39.2,DÉFICIT,158.07,17.51,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Cochabamba,2026,10,2,2026,11,117.96,19.0,103.47,133.19,41.2,29.4,29.4,DÉFICIT,205.5,18.63,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Cochabamba,2026,10,3,2026,12,177.82,19.28,149.7,196.07,54.9,25.5,19.6,DÉFICIT,282.79,19.04,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Cochabamba,2026,10,4,2027,1,220.33,19.19,182.98,246.53,35.3,37.2,27.5,NORMAL,339.15,19.14,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Cochabamba,2026,10,5,2027,2,186.79,18.92,160.26,213.86,35.3,33.3,31.4,DÉFICIT,313.9,18.95,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Cochabamba,2026,10,6,2027,3,171.6,18.83,146.46,194.08,31.4,31.3,37.3,EXCESO,225.73,18.61,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+La Paz,2026,10,1,2026,10,74.41,18.04,67.72,81.56,82.4,13.7,3.9,DÉFICIT,124.09,19.0,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+La Paz,2026,10,2,2026,11,112.16,18.52,96.84,124.47,56.9,27.4,15.7,DÉFICIT,175.39,19.72,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+La Paz,2026,10,3,2026,12,150.71,18.77,132.91,172.66,66.7,25.5,7.8,DÉFICIT,210.78,20.09,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+La Paz,2026,10,4,2027,1,196.15,18.67,172.49,222.27,47.1,19.6,33.3,DÉFICIT,270.38,20.15,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+La Paz,2026,10,5,2027,2,201.76,18.42,177.17,224.76,37.3,31.3,31.4,DÉFICIT,274.1,19.95,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+La Paz,2026,10,6,2027,3,155.69,18.45,144.22,171.89,51.0,31.4,17.6,DÉFICIT,196.92,19.74,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Oruro,2026,10,1,2026,10,3.22,10.54,1.21,4.49,84.3,13.7,2.0,DÉFICIT,4.5,9.8,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Oruro,2026,10,2,2026,11,8.92,12.33,3.27,11.88,62.7,27.5,9.8,DÉFICIT,21.71,12.06,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Oruro,2026,10,3,2026,12,17.2,13.5,7.7,25.16,92.2,7.8,0.0,DÉFICIT,33.68,13.26,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Oruro,2026,10,4,2027,1,42.54,13.27,23.39,61.7,86.3,13.7,0.0,DÉFICIT,70.66,13.46,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Oruro,2026,10,5,2027,2,42.9,12.81,26.07,55.5,90.2,5.9,3.9,DÉFICIT,73.2,12.76,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Oruro,2026,10,6,2027,3,16.71,12.87,9.08,21.8,92.2,7.8,0.0,DÉFICIT,28.85,12.46,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Pando,2026,10,1,2026,10,113.77,28.16,96.46,133.06,70.6,27.4,2.0,DÉFICIT,134.92,27.73,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Pando,2026,10,2,2026,11,167.12,27.62,148.87,183.8,76.5,19.6,3.9,DÉFICIT,191.25,27.46,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Pando,2026,10,3,2026,12,203.77,27.47,176.38,226.45,72.5,11.8,15.7,DÉFICIT,235.7,27.35,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Pando,2026,10,4,2027,1,247.45,27.42,219.33,273.85,37.3,31.3,31.4,DÉFICIT,276.72,27.36,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Pando,2026,10,5,2027,2,292.34,27.15,251.23,331.3,27.5,19.6,52.9,EXCESO,305.28,27.27,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Pando,2026,10,6,2027,3,251.46,27.26,213.01,288.51,45.1,27.4,27.5,DÉFICIT,248.53,27.15,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Potosí,2026,10,1,2026,10,4.05,9.75,3.05,4.6,98.0,2.0,0.0,DÉFICIT,9.73,9.1,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Potosí,2026,10,2,2026,11,10.66,11.66,7.03,12.89,76.5,17.6,5.9,DÉFICIT,32.11,11.19,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Potosí,2026,10,3,2026,12,21.88,12.98,15.06,27.21,96.1,3.9,0.0,DÉFICIT,52.41,12.3,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Potosí,2026,10,4,2027,1,50.23,12.77,32.75,66.67,84.3,13.7,2.0,DÉFICIT,91.49,12.45,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Potosí,2026,10,5,2027,2,43.74,12.34,30.5,51.41,84.3,7.9,7.8,DÉFICIT,89.49,11.89,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Potosí,2026,10,6,2027,3,17.27,12.14,12.1,20.52,90.2,9.8,0.0,DÉFICIT,39.37,11.41,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Santa Cruz,2026,10,1,2026,10,98.8,26.2,83.46,112.84,13.7,27.5,58.8,EXCESO,136.16,25.82,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Santa Cruz,2026,10,2,2026,11,109.21,27.21,80.68,127.93,39.2,39.2,21.6,DÉFICIT,143.57,27.21,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Santa Cruz,2026,10,3,2026,12,139.5,27.46,112.32,163.85,47.1,29.4,23.5,DÉFICIT,187.77,27.33,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Santa Cruz,2026,10,4,2027,1,169.35,27.53,130.91,199.76,35.3,29.4,35.3,DÉFICIT,219.58,27.32,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Santa Cruz,2026,10,5,2027,2,152.91,26.89,124.68,178.26,29.4,33.3,37.3,EXCESO,221.26,26.92,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Santa Cruz,2026,10,6,2027,3,131.53,26.69,107.32,153.48,27.5,35.2,37.3,EXCESO,163.36,26.32,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Tarija,2026,10,1,2026,10,50.5,19.6,45.22,53.75,0.0,15.7,84.3,EXCESO,110.34,19.23,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Tarija,2026,10,2,2026,11,78.36,21.19,62.73,91.76,21.6,33.3,45.1,EXCESO,144.77,21.69,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Tarija,2026,10,3,2026,12,127.14,22.34,105.31,147.84,41.2,31.3,27.5,DÉFICIT,185.67,22.96,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Tarija,2026,10,4,2027,1,122.54,22.63,104.6,138.92,43.1,35.3,21.6,DÉFICIT,206.87,23.42,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Tarija,2026,10,5,2027,2,134.49,21.82,114.05,156.93,37.3,45.1,17.6,NORMAL,192.15,22.83,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016
+Tarija,2026,10,6,2027,3,112.34,21.15,93.03,129.72,51.0,33.3,15.7,DÉFICIT,128.7,21.63,terciles retroanálisis SEAS5 1993-2016; sesgo corregido con CHIRPS y ERA5-Land 1993-2016

@@ -1,0 +1,42 @@
+tabla,filas,columnas,fuente,licencia
+indices/ivh_municipios,343,7,"TerraNava, IVH v4.1",CC BY 4.0 (elaboración TerraNava)
+indices/ivh_v4_componentes,343,30,"TerraNava, IVH v4.1 (componentes)",CC BY 4.0 (elaboración TerraNava)
+indices/spi_mensual,4941,7,"TerraNava, SPI a partir de CHIRPS v2.0",CC BY 4.0 (elaboración TerraNava)
+indices/spei_mensual,4941,9,"TerraNava, SPEI a partir de CHIRPS v2.0 y ERA5-Land",CC BY 4.0 (elaboración TerraNava)
+indices/drought_indices_mensual,4941,15,"TerraNava, índices de sequía a partir de CHIRPS y ERA5-Land",CC BY 4.0 (elaboración TerraNava)
+indices/etp_fao56_mensual,4941,9,"TerraNava, ET0 FAO-56 a partir de ERA5-Land",CC BY 4.0 (elaboración TerraNava)
+clima/chirps_mensual,4941,7,"CHIRPS v2.0, Climate Hazards Center (UCSB)",CC BY 4.0
+clima/era5land_mensual,4941,7,"ERA5-Land, ECMWF / Copernicus C3S",Licencia Copernicus (uso libre con atribución)
+clima/seas5_pronostico,54,17,"SEAS5, ECMWF / Copernicus C3S",Licencia Copernicus (uso libre con atribución)
+clima/seas5_retro_clima,648,11,"SEAS5 (retroprevisiones), ECMWF / Copernicus C3S",Licencia Copernicus (uso libre con atribución)
+clima/terraclimate_mensual,4860,10,"TerraClimate, Universidad de Idaho",CC0 1.0
+clima/nasa_power_mensual,3888,15,NASA POWER,Datos abiertos NASA (sin restricciones de uso)
+clima/open_meteo_mensual,8244,15,Open-Meteo (ERA5 / ERA5-Land),CC BY 4.0
+clima/clima_satelital,540,16,Open-Meteo (ERA5),CC BY 4.0
+clima/cmip6_proyecciones,2808,7,CMIP6 SSP2-4.5 (ESGF),CC BY 4.0
+agua/glofas_caudal_bolivia,4432,10,"GloFAS v4.0, Copernicus CEMS",CC BY 4.0
+agua/grace_fo_mensual,2286,7,"GRACE-FO JPL Mascons RL06.3, NASA",Datos abiertos NASA (sin restricciones de uso)
+agua/jrc_occurrence_bolivia,9,7,"JRC Global Surface Water v1.4 (Pekel et al., 2016)",CC BY 4.0
+agua/jrc_occurrence_municipios,344,11,"JRC Global Surface Water v1.4 (Pekel et al., 2016)",CC BY 4.0
+agua/jrc_transitions_bolivia,9,10,"JRC Global Surface Water v1.4 (Pekel et al., 2016)",CC BY 4.0
+agua/surface_water,9,5,"JRC Global Surface Water v1.4 (Pekel et al., 2016)",CC BY 4.0
+agua/copernicus_sentinel3_olci_cuerpos_agua,32,22,"Sentinel-3 OLCI, Copernicus",Licencia Copernicus (uso libre con atribución)
+agua/wri_aqueduct_bolivia_baseline_annual,249,54,WRI Aqueduct 4.0,CC BY 4.0
+agua/wri_aqueduct_municipios,344,34,WRI Aqueduct 4.0,CC BY 4.0
+agua/hydrobasins_bolivia,179,17,HydroBASINS v1 (HydroSHEDS),Licencia HydroSHEDS (uso libre con atribución)
+agua/hydrorivers_bolivia,19271,10,HydroRIVERS v1 (HydroSHEDS),Licencia HydroSHEDS (uso libre con atribución)
+agua/cuencas_bolivia,25,7,HydroBASINS v1 (HydroSHEDS),Licencia HydroSHEDS (uso libre con atribución)
+agua/rios_tarija,3839,7,HydroRIVERS v1 (HydroSHEDS),Licencia HydroSHEDS (uso libre con atribución)
+agua/worldbank_agua_anual,64,17,"Banco Mundial, Open Data",CC BY 4.0
+agua/worldbank_agua_larga,412,7,"Banco Mundial, Open Data",CC BY 4.0
+tierra/copernicus_fapar_bolivia,4608,12,"Copernicus GDO, anomalía de FAPAR",CC BY 4.0
+tierra/copernicus_sentinel3_lst_municipios,268,21,"Sentinel-3 SLSTR, Copernicus",Licencia Copernicus (uso libre con atribución)
+tierra/esa_worldcover_bolivia,9,28,ESA WorldCover v200 (2021),CC BY 4.0
+tierra/hansen_forest_loss,207,6,"Hansen et al., Global Forest Change v1.11",CC BY 4.0
+poblacion/worldpop_densidad,189,6,WorldPop,CC BY 4.0
+poblacion/worldbank_bolivia,960,6,"Banco Mundial, Open Data",CC BY 4.0
+poblacion/worldbank_bolivia_anual,36,20,"Banco Mundial, Open Data",CC BY 4.0
+openstreetmap/osm_agua_infraestructura,9,9,OpenStreetMap,ODbL 1.0 (OpenStreetMap)
+openstreetmap/osm_embalses_bolivia,13868,8,OpenStreetMap,ODbL 1.0 (OpenStreetMap)
+referencia/territorios,353,15,Códigos y nombres de municipios (INE Bolivia); límites no incluidos,CC BY 4.0 (elaboración TerraNava)
+referencia/fuentes_datos,34,9,"TerraNava, registro de fuentes",CC BY 4.0 (elaboración TerraNava)
