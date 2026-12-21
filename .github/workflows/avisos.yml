@@ -1,5 +1,6 @@
 name: Avisos hidrológicos del SENAMHI
-# Lee los avisos cada hora y deja el resultado en la rama «avisos» (un solo commit). Si la lectura falla, no cambia nada.
+# Lee los avisos cada hora y deja el resultado en la rama «avisos» (un solo commit).
+# Si el SENAMHI no responde, reintenta y conserva la última lectura; solo marca error si esta pasa de 6 horas.
 on:
   schedule:
     - cron: '23 * * * *'
@@ -12,15 +13,17 @@ concurrency:
 jobs:
   leer:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           filter: blob:none
           sparse-checkout: avisos
       - run: sudo apt-get update -qq && sudo apt-get install -yqq poppler-utils && pip install -q certifi
-      - run: mkdir salida && python3 avisos/leer_avisos.py --salida salida/avisos.json
+      - id: leer
+        run: bash avisos/actualizar.sh
       - name: Guardar en la rama avisos
+        if: steps.leer.outputs.nuevo == 'si'
         run: |
           cp avisos/README.md salida/README.md
           cd salida
