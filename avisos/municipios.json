@@ -1,0 +1,1717 @@
+[
+[
+"beni/baures",
+"Baures",
+"Beni"
+],
+[
+"beni/exaltacion",
+"Exaltación",
+"Beni"
+],
+[
+"beni/guayaramerin",
+"Guayaramerín",
+"Beni"
+],
+[
+"beni/huacaraje",
+"Huacaraje",
+"Beni"
+],
+[
+"beni/loreto",
+"Loreto",
+"Beni"
+],
+[
+"beni/magdalena",
+"Magdalena",
+"Beni"
+],
+[
+"beni/puerto-menor-de-rurrenabaque",
+"Puerto Menor de Rurrenabaque",
+"Beni"
+],
+[
+"beni/puerto-siles",
+"Puerto Siles",
+"Beni"
+],
+[
+"beni/reyes",
+"Reyes",
+"Beni"
+],
+[
+"beni/riberalta",
+"Riberalta",
+"Beni"
+],
+[
+"beni/san-andres",
+"San Andrés",
+"Beni"
+],
+[
+"beni/san-borja",
+"San Borja",
+"Beni"
+],
+[
+"beni/san-ignacio",
+"San Ignacio",
+"Beni"
+],
+[
+"beni/san-javier",
+"San Javier",
+"Beni"
+],
+[
+"beni/san-joaquin",
+"San Joaquín",
+"Beni"
+],
+[
+"beni/san-ramon",
+"San Ramón",
+"Beni"
+],
+[
+"beni/santa-ana",
+"Santa Ana",
+"Beni"
+],
+[
+"beni/santa-rosa",
+"Santa Rosa",
+"Beni"
+],
+[
+"beni/tioc-territorio-indigena-multietnico",
+"TIOC-Territorio Indígena Multiétnico",
+"Beni"
+],
+[
+"beni/trinidad",
+"Trinidad",
+"Beni"
+],
+[
+"chuquisaca/alcala",
+"Alcalá",
+"Chuquisaca"
+],
+[
+"chuquisaca/azurduy",
+"Azurduy",
+"Chuquisaca"
+],
+[
+"chuquisaca/camargo",
+"Camargo",
+"Chuquisaca"
+],
+[
+"chuquisaca/culpina",
+"Culpina",
+"Chuquisaca"
+],
+[
+"chuquisaca/el-villar",
+"El Villar",
+"Chuquisaca"
+],
+[
+"chuquisaca/huacareta",
+"Huacareta",
+"Chuquisaca"
+],
+[
+"chuquisaca/huacaya-autonomia-guarani-chaqueno-de-huacaya",
+"Huacaya (Autonomía Guaraní Chaqueño de Huacaya)",
+"Chuquisaca"
+],
+[
+"chuquisaca/icla",
+"Icla",
+"Chuquisaca"
+],
+[
+"chuquisaca/incahuasi",
+"Incahuasi",
+"Chuquisaca"
+],
+[
+"chuquisaca/las-carreras",
+"Las Carreras",
+"Chuquisaca"
+],
+[
+"chuquisaca/machareti",
+"Macharetí",
+"Chuquisaca"
+],
+[
+"chuquisaca/mojocoya",
+"Mojocoya",
+"Chuquisaca"
+],
+[
+"chuquisaca/monteagudo",
+"Monteagudo",
+"Chuquisaca"
+],
+[
+"chuquisaca/padilla",
+"Padilla",
+"Chuquisaca"
+],
+[
+"chuquisaca/poroma",
+"Poroma",
+"Chuquisaca"
+],
+[
+"chuquisaca/presto",
+"Presto",
+"Chuquisaca"
+],
+[
+"chuquisaca/san-lucas",
+"San Lucas",
+"Chuquisaca"
+],
+[
+"chuquisaca/sopachuy",
+"Sopachuy",
+"Chuquisaca"
+],
+[
+"chuquisaca/sucre",
+"Sucre",
+"Chuquisaca"
+],
+[
+"chuquisaca/tarabuco",
+"Tarabuco",
+"Chuquisaca"
+],
+[
+"chuquisaca/tarvita",
+"Tarvita",
+"Chuquisaca"
+],
+[
+"chuquisaca/tomina",
+"Tomina",
+"Chuquisaca"
+],
+[
+"chuquisaca/villa-abecia",
+"Villa Abecia",
+"Chuquisaca"
+],
+[
+"chuquisaca/villa-charcas",
+"Villa Charcas",
+"Chuquisaca"
+],
+[
+"chuquisaca/villa-serrano",
+"Villa Serrano",
+"Chuquisaca"
+],
+[
+"chuquisaca/villa-vaca-guzman",
+"Villa Vaca Guzmán",
+"Chuquisaca"
+],
+[
+"chuquisaca/yamparaez",
+"Yamparáez",
+"Chuquisaca"
+],
+[
+"chuquisaca/yotala",
+"Yotala",
+"Chuquisaca"
+],
+[
+"chuquisaca/zudanez",
+"Zudáñez",
+"Chuquisaca"
+],
+[
+"cochabamba/aiquile",
+"Aiquile",
+"Cochabamba"
+],
+[
+"cochabamba/alalay",
+"Alalay",
+"Cochabamba"
+],
+[
+"cochabamba/anzaldo",
+"Anzaldo",
+"Cochabamba"
+],
+[
+"cochabamba/arani",
+"Arani",
+"Cochabamba"
+],
+[
+"cochabamba/arbieto",
+"Arbieto",
+"Cochabamba"
+],
+[
+"cochabamba/arque",
+"Arque",
+"Cochabamba"
+],
+[
+"cochabamba/ayopaya",
+"Ayopaya",
+"Cochabamba"
+],
+[
+"cochabamba/bolivar",
+"Bolívar",
+"Cochabamba"
+],
+[
+"cochabamba/capinota",
+"Capinota",
+"Cochabamba"
+],
+[
+"cochabamba/chimore",
+"Chimoré",
+"Cochabamba"
+],
+[
+"cochabamba/cliza",
+"Cliza",
+"Cochabamba"
+],
+[
+"cochabamba/cocapata",
+"Cocapata",
+"Cochabamba"
+],
+[
+"cochabamba/cochabamba",
+"Cochabamba",
+"Cochabamba"
+],
+[
+"cochabamba/colcapirhua",
+"Colcapirhua",
+"Cochabamba"
+],
+[
+"cochabamba/colomi",
+"Colomi",
+"Cochabamba"
+],
+[
+"cochabamba/entre-rios",
+"Entre Ríos",
+"Cochabamba"
+],
+[
+"cochabamba/mizque",
+"Mizque",
+"Cochabamba"
+],
+[
+"cochabamba/morochata",
+"Morochata",
+"Cochabamba"
+],
+[
+"cochabamba/omereque",
+"Omereque",
+"Cochabamba"
+],
+[
+"cochabamba/pasorapa",
+"Pasorapa",
+"Cochabamba"
+],
+[
+"cochabamba/pocona",
+"Pocona",
+"Cochabamba"
+],
+[
+"cochabamba/pojo",
+"Pojo",
+"Cochabamba"
+],
+[
+"cochabamba/puerto-villarroel",
+"Puerto Villarroel",
+"Cochabamba"
+],
+[
+"cochabamba/punata",
+"Punata",
+"Cochabamba"
+],
+[
+"cochabamba/quillacollo",
+"Quillacollo",
+"Cochabamba"
+],
+[
+"cochabamba/sacaba",
+"Sacaba",
+"Cochabamba"
+],
+[
+"cochabamba/sacabamba",
+"Sacabamba",
+"Cochabamba"
+],
+[
+"cochabamba/san-benito",
+"San Benito",
+"Cochabamba"
+],
+[
+"cochabamba/santivanez",
+"Santiváñez",
+"Cochabamba"
+],
+[
+"cochabamba/shinahota",
+"Shinahota",
+"Cochabamba"
+],
+[
+"cochabamba/sicaya",
+"Sicaya",
+"Cochabamba"
+],
+[
+"cochabamba/sipesipe",
+"Sipesipe",
+"Cochabamba"
+],
+[
+"cochabamba/tacachi",
+"Tacachi",
+"Cochabamba"
+],
+[
+"cochabamba/tacopaya",
+"Tacopaya",
+"Cochabamba"
+],
+[
+"cochabamba/tapacari",
+"Tapacarí",
+"Cochabamba"
+],
+[
+"cochabamba/tarata",
+"Tarata",
+"Cochabamba"
+],
+[
+"cochabamba/tioc-raqaypampa",
+"TIOC-Raqaypampa",
+"Cochabamba"
+],
+[
+"cochabamba/tiquipaya",
+"Tiquipaya",
+"Cochabamba"
+],
+[
+"cochabamba/tiraque",
+"Tiraque",
+"Cochabamba"
+],
+[
+"cochabamba/toco",
+"Toco",
+"Cochabamba"
+],
+[
+"cochabamba/tolata",
+"Tolata",
+"Cochabamba"
+],
+[
+"cochabamba/totora",
+"Totora",
+"Cochabamba"
+],
+[
+"cochabamba/vacas",
+"Vacas",
+"Cochabamba"
+],
+[
+"cochabamba/vila-vila",
+"Vila Vila",
+"Cochabamba"
+],
+[
+"cochabamba/villa-gualberto-villarroel",
+"Villa Gualberto Villarroel",
+"Cochabamba"
+],
+[
+"cochabamba/villa-rivero",
+"Villa Rivero",
+"Cochabamba"
+],
+[
+"cochabamba/villa-tunari",
+"Villa Tunari",
+"Cochabamba"
+],
+[
+"cochabamba/vinto",
+"Vinto",
+"Cochabamba"
+],
+[
+"la-paz/achacachi",
+"Achacachi",
+"La Paz"
+],
+[
+"la-paz/achocalla",
+"Achocalla",
+"La Paz"
+],
+[
+"la-paz/alto-beni",
+"Alto Beni",
+"La Paz"
+],
+[
+"la-paz/apolo",
+"Apolo",
+"La Paz"
+],
+[
+"la-paz/aucapata",
+"Aucapata",
+"La Paz"
+],
+[
+"la-paz/ayata",
+"Ayata",
+"La Paz"
+],
+[
+"la-paz/ayo-ayo",
+"Ayo Ayo",
+"La Paz"
+],
+[
+"la-paz/batallas",
+"Batallas",
+"La Paz"
+],
+[
+"la-paz/cairoma",
+"Cairoma",
+"La Paz"
+],
+[
+"la-paz/cajuata",
+"Cajuata",
+"La Paz"
+],
+[
+"la-paz/calacoto",
+"Calacoto",
+"La Paz"
+],
+[
+"la-paz/calamarca",
+"Calamarca",
+"La Paz"
+],
+[
+"la-paz/caquiaviri",
+"Caquiaviri",
+"La Paz"
+],
+[
+"la-paz/caranavi",
+"Caranavi",
+"La Paz"
+],
+[
+"la-paz/catacora",
+"Catacora",
+"La Paz"
+],
+[
+"la-paz/chacarilla",
+"Chacarilla",
+"La Paz"
+],
+[
+"la-paz/charana",
+"Charaña",
+"La Paz"
+],
+[
+"la-paz/charazani",
+"Charazani",
+"La Paz"
+],
+[
+"la-paz/chua-cocani",
+"Chua Cocani",
+"La Paz"
+],
+[
+"la-paz/chulumani",
+"Chulumani",
+"La Paz"
+],
+[
+"la-paz/chuma",
+"Chuma",
+"La Paz"
+],
+[
+"la-paz/collana",
+"Collana",
+"La Paz"
+],
+[
+"la-paz/colquencha",
+"Colquencha",
+"La Paz"
+],
+[
+"la-paz/colquiri",
+"Colquiri",
+"La Paz"
+],
+[
+"la-paz/comanche",
+"Comanche",
+"La Paz"
+],
+[
+"la-paz/combaya",
+"Combaya",
+"La Paz"
+],
+[
+"la-paz/copacabana",
+"Copacabana",
+"La Paz"
+],
+[
+"la-paz/coripata",
+"Coripata",
+"La Paz"
+],
+[
+"la-paz/corocoro",
+"Corocoro",
+"La Paz"
+],
+[
+"la-paz/coroico",
+"Coroico",
+"La Paz"
+],
+[
+"la-paz/curva",
+"Curva",
+"La Paz"
+],
+[
+"la-paz/desaguadero",
+"Desaguadero",
+"La Paz"
+],
+[
+"la-paz/el-alto",
+"El Alto",
+"La Paz"
+],
+[
+"la-paz/escoma",
+"Escoma",
+"La Paz"
+],
+[
+"la-paz/guanay",
+"Guanay",
+"La Paz"
+],
+[
+"la-paz/huarina",
+"Huarina",
+"La Paz"
+],
+[
+"la-paz/huatajata",
+"Huatajata",
+"La Paz"
+],
+[
+"la-paz/humanata",
+"Humanata",
+"La Paz"
+],
+[
+"la-paz/ichoca",
+"Ichoca",
+"La Paz"
+],
+[
+"la-paz/inquisivi",
+"Inquisivi",
+"La Paz"
+],
+[
+"la-paz/irupana",
+"Irupana",
+"La Paz"
+],
+[
+"la-paz/ixiamas",
+"Ixiamas",
+"La Paz"
+],
+[
+"la-paz/jesus-de-machaka",
+"Jesús de Machaka",
+"La Paz"
+],
+[
+"la-paz/la-asunta",
+"La Asunta",
+"La Paz"
+],
+[
+"la-paz/la-marka-san-andres-de-machaca",
+"La (Marka) San Andrés de Machaca",
+"La Paz"
+],
+[
+"la-paz/laja",
+"Laja",
+"La Paz"
+],
+[
+"la-paz/luribay",
+"Luribay",
+"La Paz"
+],
+[
+"la-paz/malla",
+"Malla",
+"La Paz"
+],
+[
+"la-paz/mapiri",
+"Mapiri",
+"La Paz"
+],
+[
+"la-paz/mecapaca",
+"Mecapaca",
+"La Paz"
+],
+[
+"la-paz/mocomoco",
+"Mocomoco",
+"La Paz"
+],
+[
+"la-paz/nazacara-de-pacajes",
+"Nazacara de Pacajes",
+"La Paz"
+],
+[
+"la-paz/nuestra-senora-de-la-paz",
+"Nuestra Señora de La Paz",
+"La Paz"
+],
+[
+"la-paz/palca",
+"Palca",
+"La Paz"
+],
+[
+"la-paz/palos-blancos",
+"Palos Blancos",
+"La Paz"
+],
+[
+"la-paz/papel-pampa",
+"Papel Pampa",
+"La Paz"
+],
+[
+"la-paz/patacamaya",
+"Patacamaya",
+"La Paz"
+],
+[
+"la-paz/pelechuco",
+"Pelechuco",
+"La Paz"
+],
+[
+"la-paz/pucarani",
+"Pucarani",
+"La Paz"
+],
+[
+"la-paz/puerto-acosta",
+"Puerto Acosta",
+"La Paz"
+],
+[
+"la-paz/puerto-mayor-de-carabuco",
+"Puerto Mayor de Carabuco",
+"La Paz"
+],
+[
+"la-paz/puerto-mayor-de-guaqui",
+"Puerto Mayor de Guaqui",
+"La Paz"
+],
+[
+"la-paz/puerto-perez",
+"Puerto Pérez",
+"La Paz"
+],
+[
+"la-paz/quiabaya",
+"Quiabaya",
+"La Paz"
+],
+[
+"la-paz/quime",
+"Quime",
+"La Paz"
+],
+[
+"la-paz/san-buenaventura",
+"San Buenaventura",
+"La Paz"
+],
+[
+"la-paz/san-pedro-de-curahuara",
+"San Pedro de Curahuara",
+"La Paz"
+],
+[
+"la-paz/san-pedro-de-tiquina",
+"San Pedro de Tiquina",
+"La Paz"
+],
+[
+"la-paz/santiago-de-callapa",
+"Santiago de Callapa",
+"La Paz"
+],
+[
+"la-paz/santiago-de-huata",
+"Santiago de Huata",
+"La Paz"
+],
+[
+"la-paz/santiago-de-machaca",
+"Santiago de Machaca",
+"La Paz"
+],
+[
+"la-paz/sapahaqui",
+"Sapahaqui",
+"La Paz"
+],
+[
+"la-paz/sicasica",
+"Sicasica",
+"La Paz"
+],
+[
+"la-paz/sorata",
+"Sorata",
+"La Paz"
+],
+[
+"la-paz/tacacoma",
+"Tacacoma",
+"La Paz"
+],
+[
+"la-paz/taraco",
+"Taraco",
+"La Paz"
+],
+[
+"la-paz/teoponte",
+"Teoponte",
+"La Paz"
+],
+[
+"la-paz/tiahuanacu",
+"Tiahuanacu",
+"La Paz"
+],
+[
+"la-paz/tipuani",
+"Tipuani",
+"La Paz"
+],
+[
+"la-paz/tito-yupanqui",
+"Tito Yupanqui",
+"La Paz"
+],
+[
+"la-paz/umala",
+"Umala",
+"La Paz"
+],
+[
+"la-paz/viacha",
+"Viacha",
+"La Paz"
+],
+[
+"la-paz/villa-ancoraimes",
+"Villa Ancoraimes",
+"La Paz"
+],
+[
+"la-paz/villa-libertad-licoma",
+"Villa Libertad Licoma",
+"La Paz"
+],
+[
+"la-paz/waldo-ballivian",
+"Waldo Ballivián",
+"La Paz"
+],
+[
+"la-paz/yaco",
+"Yaco",
+"La Paz"
+],
+[
+"la-paz/yanacachi",
+"Yanacachi",
+"La Paz"
+],
+[
+"oruro/andamarca",
+"Andamarca",
+"Oruro"
+],
+[
+"oruro/antequera",
+"Antequera",
+"Oruro"
+],
+[
+"oruro/belen-de-andamarca",
+"Belén de Andamarca",
+"Oruro"
+],
+[
+"oruro/caracollo",
+"Caracollo",
+"Oruro"
+],
+[
+"oruro/carangas",
+"Carangas",
+"Oruro"
+],
+[
+"oruro/challapata",
+"Challapata",
+"Oruro"
+],
+[
+"oruro/choquecota",
+"Choquecota",
+"Oruro"
+],
+[
+"oruro/coipasa",
+"Coipasa",
+"Oruro"
+],
+[
+"oruro/corque",
+"Corque",
+"Oruro"
+],
+[
+"oruro/cruz-de-machacamarca",
+"Cruz de Machacamarca",
+"Oruro"
+],
+[
+"oruro/curahuara-de-carangas",
+"Curahuara de Carangas",
+"Oruro"
+],
+[
+"oruro/el-choro",
+"El Choro",
+"Oruro"
+],
+[
+"oruro/escara",
+"Escara",
+"Oruro"
+],
+[
+"oruro/esmeralda",
+"Esmeralda",
+"Oruro"
+],
+[
+"oruro/eucaliptus",
+"Eucaliptus",
+"Oruro"
+],
+[
+"oruro/huachacalla",
+"Huachacalla",
+"Oruro"
+],
+[
+"oruro/huanuni",
+"Huanuni",
+"Oruro"
+],
+[
+"oruro/la-rivera",
+"La Rivera",
+"Oruro"
+],
+[
+"oruro/machacamarca",
+"Machacamarca",
+"Oruro"
+],
+[
+"oruro/oruro",
+"Oruro",
+"Oruro"
+],
+[
+"oruro/pampa-aullagas",
+"Pampa Aullagas",
+"Oruro"
+],
+[
+"oruro/paria",
+"Paria",
+"Oruro"
+],
+[
+"oruro/pazna",
+"Pazña",
+"Oruro"
+],
+[
+"oruro/poopo",
+"Poopó",
+"Oruro"
+],
+[
+"oruro/sabaya",
+"Sabaya",
+"Oruro"
+],
+[
+"oruro/salinas-de-garci-mendoza-autonomia-indigena-originario-campesina-de-salinas",
+"Salinas de Garci Mendoza (Autonomía Indígena Originario Campesina de Salinas)",
+"Oruro"
+],
+[
+"oruro/santiago-de-huari",
+"Santiago de Huari",
+"Oruro"
+],
+[
+"oruro/santiago-de-huayllamarca",
+"Santiago de Huayllamarca",
+"Oruro"
+],
+[
+"oruro/santuario-de-quillacas",
+"Santuario de Quillacas",
+"Oruro"
+],
+[
+"oruro/todos-santos",
+"Todos Santos",
+"Oruro"
+],
+[
+"oruro/toledo",
+"Toledo",
+"Oruro"
+],
+[
+"oruro/totora",
+"Totora",
+"Oruro"
+],
+[
+"oruro/turco",
+"Turco",
+"Oruro"
+],
+[
+"oruro/uru-chipaya-nacion-originaria-uru-chipaya",
+"Uru Chipaya (Nación Originaria Uru Chipaya)",
+"Oruro"
+],
+[
+"oruro/yunguyo-del-litoral",
+"Yunguyo del Litoral",
+"Oruro"
+],
+[
+"pando/bella-flor",
+"Bella Flor",
+"Pando"
+],
+[
+"pando/bolpebra",
+"Bolpebra",
+"Pando"
+],
+[
+"pando/cobija",
+"Cobija",
+"Pando"
+],
+[
+"pando/filadelfia",
+"Filadelfia",
+"Pando"
+],
+[
+"pando/ingavi",
+"Ingavi",
+"Pando"
+],
+[
+"pando/nueva-esperanza",
+"Nueva Esperanza",
+"Pando"
+],
+[
+"pando/porvenir",
+"Porvenir",
+"Pando"
+],
+[
+"pando/puerto-gonzalo-moreno",
+"Puerto Gonzalo Moreno",
+"Pando"
+],
+[
+"pando/puerto-rico",
+"Puerto Rico",
+"Pando"
+],
+[
+"pando/san-lorenzo",
+"San Lorenzo",
+"Pando"
+],
+[
+"pando/san-pedro",
+"San Pedro",
+"Pando"
+],
+[
+"pando/santa-rosa",
+"Santa Rosa",
+"Pando"
+],
+[
+"pando/santos-mercado",
+"Santos Mercado",
+"Pando"
+],
+[
+"pando/sena",
+"Sena",
+"Pando"
+],
+[
+"pando/villa-nueva",
+"Villa Nueva",
+"Pando"
+],
+[
+"potosi/acasio",
+"Acasio",
+"Potosí"
+],
+[
+"potosi/arampampa",
+"Arampampa",
+"Potosí"
+],
+[
+"potosi/atocha",
+"Atocha",
+"Potosí"
+],
+[
+"potosi/betanzos",
+"Betanzos",
+"Potosí"
+],
+[
+"potosi/caiza-d",
+"Caiza \"D\"",
+"Potosí"
+],
+[
+"potosi/caripuyo",
+"Caripuyo",
+"Potosí"
+],
+[
+"potosi/chaqui",
+"Chaquí",
+"Potosí"
+],
+[
+"potosi/chayanta",
+"Chayanta",
+"Potosí"
+],
+[
+"potosi/chuquihuta-ayllu-jucumani",
+"Chuquihuta Ayllu Jucumani",
+"Potosí"
+],
+[
+"potosi/ckochas",
+"Ckochas",
+"Potosí"
+],
+[
+"potosi/colcha-k",
+"Colcha \"K\"",
+"Potosí"
+],
+[
+"potosi/colquechaca",
+"Colquechaca",
+"Potosí"
+],
+[
+"potosi/cotagaita",
+"Cotagaita",
+"Potosí"
+],
+[
+"potosi/llallagua",
+"Llallagua",
+"Potosí"
+],
+[
+"potosi/llica",
+"Llica",
+"Potosí"
+],
+[
+"potosi/mojinete",
+"Mojinete",
+"Potosí"
+],
+[
+"potosi/ocuri",
+"Ocurí",
+"Potosí"
+],
+[
+"potosi/pocoata",
+"Pocoata",
+"Potosí"
+],
+[
+"potosi/porco",
+"Porco",
+"Potosí"
+],
+[
+"potosi/potosi",
+"Potosí",
+"Potosí"
+],
+[
+"potosi/puna",
+"Puna",
+"Potosí"
+],
+[
+"potosi/ravelo",
+"Ravelo",
+"Potosí"
+],
+[
+"potosi/sacaca",
+"Sacaca",
+"Potosí"
+],
+[
+"potosi/san-agustin",
+"San Agustín",
+"Potosí"
+],
+[
+"potosi/san-antonio-de-esmoruco",
+"San Antonio de Esmoruco",
+"Potosí"
+],
+[
+"potosi/san-pablo",
+"San Pablo",
+"Potosí"
+],
+[
+"potosi/san-pedro",
+"San Pedro",
+"Potosí"
+],
+[
+"potosi/san-pedro-de-macha",
+"San Pedro de Macha",
+"Potosí"
+],
+[
+"potosi/san-pedro-de-quemes",
+"San Pedro de Quemes",
+"Potosí"
+],
+[
+"potosi/tacobamba",
+"Tacobamba",
+"Potosí"
+],
+[
+"potosi/tahua",
+"Tahua",
+"Potosí"
+],
+[
+"potosi/tinguipaya",
+"Tinguipaya",
+"Potosí"
+],
+[
+"potosi/tioc-jatun-ayllu-yura",
+"TIOC-Jatun Ayllu Yura",
+"Potosí"
+],
+[
+"potosi/tomave",
+"Tomave",
+"Potosí"
+],
+[
+"potosi/toro-toro",
+"Toro Toro",
+"Potosí"
+],
+[
+"potosi/tupiza",
+"Tupiza",
+"Potosí"
+],
+[
+"potosi/uncia",
+"Uncía",
+"Potosí"
+],
+[
+"potosi/urmiri",
+"Urmiri",
+"Potosí"
+],
+[
+"potosi/uyuni",
+"Uyuni",
+"Potosí"
+],
+[
+"potosi/villazon",
+"Villazón",
+"Potosí"
+],
+[
+"potosi/vitichi",
+"Vitichi",
+"Potosí"
+],
+[
+"potosi/yocalla",
+"Yocalla",
+"Potosí"
+],
+[
+"santa-cruz/ascencion-de-guarayos",
+"Ascención de Guarayos",
+"Santa Cruz"
+],
+[
+"santa-cruz/boyuibe",
+"Boyuibe",
+"Santa Cruz"
+],
+[
+"santa-cruz/buena-vista",
+"Buena Vista",
+"Santa Cruz"
+],
+[
+"santa-cruz/cabezas",
+"Cabezas",
+"Santa Cruz"
+],
+[
+"santa-cruz/camiri",
+"Camiri",
+"Santa Cruz"
+],
+[
+"santa-cruz/charagua-autonomia-guarani-charagua-iyambae",
+"Charagua (Autonomía Guaraní Charagua Iyambae)",
+"Santa Cruz"
+],
+[
+"santa-cruz/colpa-belgica",
+"Colpa Bélgica",
+"Santa Cruz"
+],
+[
+"santa-cruz/comarapa",
+"Comarapa",
+"Santa Cruz"
+],
+[
+"santa-cruz/concepcion",
+"Concepción",
+"Santa Cruz"
+],
+[
+"santa-cruz/cotoca",
+"Cotoca",
+"Santa Cruz"
+],
+[
+"santa-cruz/cuatro-canadas",
+"Cuatro Cañadas",
+"Santa Cruz"
+],
+[
+"santa-cruz/cuevo",
+"Cuevo",
+"Santa Cruz"
+],
+[
+"santa-cruz/el-carmen-rivero-torrez",
+"El Carmen Rivero Tórrez",
+"Santa Cruz"
+],
+[
+"santa-cruz/el-puente",
+"El Puente",
+"Santa Cruz"
+],
+[
+"santa-cruz/el-torno",
+"El Torno",
+"Santa Cruz"
+],
+[
+"santa-cruz/fernandez-alonso",
+"Fernández Alonso",
+"Santa Cruz"
+],
+[
+"santa-cruz/general-saavedra",
+"General Saavedra",
+"Santa Cruz"
+],
+[
+"santa-cruz/gutierrez-autonomia-indigena-kereimba-iyaambae",
+"Gutiérrez (Autonomía Indígena Kereimba Iyaambae)",
+"Santa Cruz"
+],
+[
+"santa-cruz/la-guardia",
+"La Guardia",
+"Santa Cruz"
+],
+[
+"santa-cruz/lagunillas",
+"Lagunillas",
+"Santa Cruz"
+],
+[
+"santa-cruz/mairana",
+"Mairana",
+"Santa Cruz"
+],
+[
+"santa-cruz/mineros",
+"Mineros",
+"Santa Cruz"
+],
+[
+"santa-cruz/montero",
+"Montero",
+"Santa Cruz"
+],
+[
+"santa-cruz/moromoro",
+"Moromoro",
+"Santa Cruz"
+],
+[
+"santa-cruz/okinawa-uno",
+"Okinawa Uno",
+"Santa Cruz"
+],
+[
+"santa-cruz/pailon",
+"Pailón",
+"Santa Cruz"
+],
+[
+"santa-cruz/pampagrande",
+"Pampagrande",
+"Santa Cruz"
+],
+[
+"santa-cruz/porongo",
+"Porongo",
+"Santa Cruz"
+],
+[
+"santa-cruz/portachuelo",
+"Portachuelo",
+"Santa Cruz"
+],
+[
+"santa-cruz/postrervalle",
+"Postrervalle",
+"Santa Cruz"
+],
+[
+"santa-cruz/pucara",
+"Pucará",
+"Santa Cruz"
+],
+[
+"santa-cruz/puerto-quijarro",
+"Puerto Quijarro",
+"Santa Cruz"
+],
+[
+"santa-cruz/puerto-suarez",
+"Puerto Suárez",
+"Santa Cruz"
+],
+[
+"santa-cruz/quirusillas",
+"Quirusillas",
+"Santa Cruz"
+],
+[
+"santa-cruz/robore",
+"Roboré",
+"Santa Cruz"
+],
+[
+"santa-cruz/saipina",
+"Saipina",
+"Santa Cruz"
+],
+[
+"santa-cruz/samaipata",
+"Samaipata",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-antonio-de-lomerio",
+"San Antonio de Lomerio",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-carlos",
+"San Carlos",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-ignacio",
+"San Ignacio",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-javier",
+"San Javier",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-jose",
+"San José",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-juan",
+"San Juan",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-julian",
+"San Julián",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-matias",
+"San Matías",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-miguel",
+"San Miguel",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-pedro",
+"San Pedro",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-rafael",
+"San Rafael",
+"Santa Cruz"
+],
+[
+"santa-cruz/san-ramon",
+"San Ramón",
+"Santa Cruz"
+],
+[
+"santa-cruz/santa-cruz-de-la-sierra",
+"Santa Cruz de la Sierra",
+"Santa Cruz"
+],
+[
+"santa-cruz/santa-rosa",
+"Santa Rosa",
+"Santa Cruz"
+],
+[
+"santa-cruz/trigal",
+"Trigal",
+"Santa Cruz"
+],
+[
+"santa-cruz/urubicha",
+"Urubichá",
+"Santa Cruz"
+],
+[
+"santa-cruz/vallegrande",
+"Vallegrande",
+"Santa Cruz"
+],
+[
+"santa-cruz/warnes",
+"Warnes",
+"Santa Cruz"
+],
+[
+"santa-cruz/yapacani",
+"Yapacaní",
+"Santa Cruz"
+],
+[
+"tarija/bermejo",
+"Bermejo",
+"Tarija"
+],
+[
+"tarija/carapari",
+"Caraparí",
+"Tarija"
+],
+[
+"tarija/el-puente",
+"El Puente",
+"Tarija"
+],
+[
+"tarija/entre-rios",
+"Entre Ríos",
+"Tarija"
+],
+[
+"tarija/padcaya",
+"Padcaya",
+"Tarija"
+],
+[
+"tarija/san-lorenzo",
+"San Lorenzo",
+"Tarija"
+],
+[
+"tarija/tarija",
+"Tarija",
+"Tarija"
+],
+[
+"tarija/uriondo",
+"Uriondo",
+"Tarija"
+],
+[
+"tarija/villa-montes",
+"Villa Montes",
+"Tarija"
+],
+[
+"tarija/yacuiba",
+"Yacuiba",
+"Tarija"
+],
+[
+"tarija/yunchara",
+"Yunchará",
+"Tarija"
+]
+]
