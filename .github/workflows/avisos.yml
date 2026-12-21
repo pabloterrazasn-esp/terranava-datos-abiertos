@@ -3,7 +3,10 @@ name: Avisos hidrológicos del SENAMHI
 # Si el SENAMHI no responde, reintenta y conserva la última lectura; solo marca error si esta pasa de 6 horas.
 on:
   schedule:
-    - cron: '23 * * * *'
+    # GitHub retrasa o se salta algunas horas: tres intentos por hora; si ya hay una lectura reciente, no se consulta al SENAMHI.
+    - cron: '11 * * * *'
+    - cron: '31 * * * *'
+    - cron: '51 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,6 +25,8 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -yqq poppler-utils && pip install -q certifi
       - id: leer
         run: bash avisos/actualizar.sh
+        env:
+          PROGRAMADA: ${{ github.event_name == 'schedule' }}
       - name: Guardar en la rama avisos
         if: steps.leer.outputs.nuevo == 'si'
         run: |
