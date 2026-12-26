@@ -1,0 +1,2713 @@
+{
+ "consultado": "2026-12-26T16:18-04:00",
+ "fuente": "SENAMHI Bolivia",
+ "fuente_url": "https://senamhi.gob.bo/alertas2.php",
+ "ultimo_aviso_publicado": "2026-12-24 21:08:35",
+ "aviso": "TerraNava no emite alertas. Que un municipio no figure no significa que no haya riesgo. Vale siempre el PDF oficial.",
+ "avisos": [
+  {
+   "id": 1562,
+   "numero": "63/2026",
+   "nivel": "NARANJA",
+   "publicado": "2026-12-24 21:08:35",
+   "inicio": "2026-12-24",
+   "fin": "2027-01-04",
+   "pdf": "https://senamhi.gob.bo/pdf_alertas/alerta_1562.pdf",
+   "tramos": [
+    {
+     "departamento": "Tarija",
+     "rio": "Río Guadalquivir",
+     "poblados": [
+      "San Mateo",
+      "Monte Sur"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Tarija",
+     "rio": "Río Bermejo",
+     "poblados": [
+      "Los Pozos",
+      "Bermejo"
+     ],
+     "municipios": [
+      "tarija/bermejo"
+     ]
+    },
+    {
+     "departamento": "Tarija",
+     "rio": "Río Salinas",
+     "poblados": [
+      "Entre Ríos",
+      "Los Naranjos",
+      "Salinas"
+     ],
+     "municipios": [
+      "tarija/entre-rios"
+     ]
+    },
+    {
+     "departamento": "Tarija",
+     "rio": "Río San Telmo",
+     "poblados": [
+      "San Telmo"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Tarija",
+     "rio": "Quebradas",
+     "poblados": [
+      "Yacuiba"
+     ],
+     "municipios": [
+      "tarija/yacuiba"
+     ]
+    },
+    {
+     "departamento": "Tarija",
+     "rio": "Río Pilaya",
+     "poblados": [
+      "San Josesito"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Pilcomayo",
+     "poblados": [
+      "Villa Charcas",
+      "Incahuasi",
+      "Wancarani",
+      "Duraznal",
+      "San Lucas",
+      "Azurduy"
+     ],
+     "municipios": [
+      "chuquisaca/villa-charcas",
+      "chuquisaca/incahuasi",
+      "chuquisaca/san-lucas",
+      "chuquisaca/azurduy"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Chinimayu",
+     "poblados": [
+      "Camargo",
+      "Palca Grande"
+     ],
+     "municipios": [
+      "chuquisaca/camargo"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Parapetí",
+     "poblados": [
+      "Azurduy",
+      "San Pablo de Huacareta",
+      "Monteagudo"
+     ],
+     "municipios": [
+      "chuquisaca/azurduy",
+      "chuquisaca/huacareta",
+      "chuquisaca/monteagudo"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Chico",
+     "poblados": [
+      "Chuqui Chuqui",
+      "Surima"
+     ],
+     "municipios": [
+      "chuquisaca/sucre"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Presto",
+     "poblados": [
+      "Presto"
+     ],
+     "municipios": [
+      "chuquisaca/presto"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Tomina",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Pescado",
+     "poblados": [
+      "Padilla"
+     ],
+     "municipios": [
+      "chuquisaca/padilla"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Zudañes",
+     "poblados": [
+      "Zudañez"
+     ],
+     "municipios": [
+      "chuquisaca/zudanez"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Azero",
+     "poblados": [
+      "Azurduy"
+     ],
+     "municipios": [
+      "chuquisaca/azurduy"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Ravelo",
+     "poblados": [
+      "Ravelo"
+     ],
+     "municipios": [
+      "potosi/ravelo"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Potolo",
+     "poblados": [
+      "Potolo"
+     ],
+     "municipios": [
+      "chuquisaca/sucre"
+     ]
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Cachimayu",
+     "poblados": [
+      "Puente Chaunaca"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Chuquisaca",
+     "rio": "Río Quirpirchaca",
+     "poblados": [
+      "Chuquisaca Ciudad"
+     ],
+     "municipios": [
+      "chuquisaca/sucre"
+     ]
+    },
+    {
+     "departamento": "Santa Cruz",
+     "rio": "Río Ichilo",
+     "poblados": [
+      "Bulo Bulo",
+      "San Juan Campo Victoria",
+      "San Germán",
+      "Avaróa Molle",
+      "Villa Rosario",
+      "Barranca General Román"
+     ],
+     "municipios": [
+      "cochabamba/entre-rios",
+      "santa-cruz/yapacani"
+     ]
+    },
+    {
+     "departamento": "Santa Cruz",
+     "rio": "Río Yapacaní",
+     "poblados": [
+      "Yapacaní",
+      "San Juan de Yapacaní",
+      "Quirusillas",
+      "Mairana",
+      "Trigal"
+     ],
+     "municipios": [
+      "santa-cruz/yapacani",
+      "santa-cruz/san-juan",
+      "santa-cruz/quirusillas",
+      "santa-cruz/mairana",
+      "santa-cruz/trigal"
+     ]
+    },
+    {
+     "departamento": "Santa Cruz",
+     "rio": "Río Surutú",
+     "poblados": [
+      "San Carlos"
+     ],
+     "municipios": [
+      "santa-cruz/san-carlos"
+     ]
+    },
+    {
+     "departamento": "Santa Cruz",
+     "rio": "Río Piraí",
+     "poblados": [
+      "La Junta",
+      "La Angostura",
+      "Samaipata",
+      "La Guardia",
+      "El Torno",
+      "Porongo",
+      "Warnes",
+      "Montero",
+      "General Saavedra",
+      "Mineros",
+      "La Guardia",
+      "Santa Cruz de la Sierra",
+      "San Pedro"
+     ],
+     "municipios": [
+      "santa-cruz/samaipata",
+      "santa-cruz/la-guardia",
+      "santa-cruz/el-torno",
+      "santa-cruz/porongo",
+      "santa-cruz/warnes",
+      "santa-cruz/montero",
+      "santa-cruz/general-saavedra",
+      "santa-cruz/mineros",
+      "santa-cruz/santa-cruz-de-la-sierra",
+      "santa-cruz/san-pedro"
+     ]
+    },
+    {
+     "departamento": "Santa Cruz",
+     "rio": "Río Ñancahuasu",
+     "poblados": [
+      "Juntas",
+      "Lagunillas",
+      "Cabezas"
+     ],
+     "municipios": [
+      "santa-cruz/lagunillas",
+      "santa-cruz/cabezas"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Ichilo",
+     "poblados": [
+      "Puerto Villarroel",
+      "Puerto Grethel",
+      "Entre Ríos",
+      "Bulo Bulo"
+     ],
+     "municipios": [
+      "cochabamba/puerto-villarroel",
+      "cochabamba/entre-rios"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Ivirgarzama",
+     "poblados": [
+      "Ivirgarzama"
+     ],
+     "municipios": [
+      "cochabamba/puerto-villarroel"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Magareño",
+     "poblados": [
+      "Ivirgarzama"
+     ],
+     "municipios": [
+      "cochabamba/puerto-villarroel"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Chimoré",
+     "poblados": [
+      "Chimoré"
+     ],
+     "municipios": [
+      "cochabamba/chimore"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Sacta",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Chapare",
+     "poblados": [
+      "Villa Tunari",
+      "Puerto San Pedro"
+     ],
+     "municipios": [
+      "cochabamba/villa-tunari"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Chipiriri",
+     "poblados": [
+      "Puerto San Francisco"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Eterazama",
+     "poblados": [
+      "Eterazama"
+     ],
+     "municipios": [
+      "cochabamba/villa-tunari"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Ichóa",
+     "poblados": [
+      "Ichóa"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Isiboro",
+     "poblados": [
+      "San Miguel de Isiboro",
+      "San Cristobal"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Venticuatro",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Santa Elena (Cotacajes)",
+     "poblados": [
+      "Incacasani",
+      "Maravillas",
+      "Villa El Carmen"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Mizque",
+     "poblados": [
+      "Mizque",
+      "Pojo"
+     ],
+     "municipios": [
+      "cochabamba/mizque",
+      "cochabamba/pojo"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Pojo",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Omereque",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Isiboro",
+     "poblados": [
+      "Gundonovia"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Secure",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Cotacajes",
+     "poblados": [
+      "Cimarrón"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Boopi",
+     "poblados": [
+      "La Asunta"
+     ],
+     "municipios": [
+      "la-paz/la-asunta"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Tamampaya",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Solacama",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Unduavi",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Taquesi",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Miguillas",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Zongo",
+     "poblados": [
+      "Zongo",
+      "Cahua",
+      "Apana",
+      "Fariñas"
+     ],
+     "municipios": [
+      "la-paz/nuestra-senora-de-la-paz"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Coroico",
+     "poblados": [
+      "Coroico",
+      "Caranavi",
+      "Santa Rita de Buenos Aires"
+     ],
+     "municipios": [
+      "la-paz/coroico",
+      "la-paz/caranavi"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Yara",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Tipuani",
+     "poblados": [
+      "Tipuani",
+      "Chima",
+      "Bartolo",
+      "Guanay"
+     ],
+     "municipios": [
+      "la-paz/tipuani",
+      "la-paz/guanay"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Mapiri",
+     "poblados": [
+      "Guanay",
+      "Angosto Quercano",
+      "Mapiri"
+     ],
+     "municipios": [
+      "la-paz/guanay",
+      "la-paz/mapiri"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Kaka",
+     "poblados": [
+      "Teoponte"
+     ],
+     "municipios": [
+      "la-paz/teoponte"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Tuichi",
+     "poblados": [
+      "Pelechuco"
+     ],
+     "municipios": [
+      "la-paz/pelechuco"
+     ]
+    }
+   ],
+   "sin_ubicar": [
+    {
+     "poblado": "San Mateo",
+     "departamento": "Tarija",
+     "rio": "Río Guadalquivir"
+    },
+    {
+     "poblado": "Monte Sur",
+     "departamento": "Tarija",
+     "rio": "Río Guadalquivir"
+    },
+    {
+     "poblado": "Los Pozos",
+     "departamento": "Tarija",
+     "rio": "Río Bermejo"
+    },
+    {
+     "poblado": "San Telmo",
+     "departamento": "Tarija",
+     "rio": "Río San Telmo"
+    },
+    {
+     "poblado": "San Josesito",
+     "departamento": "Tarija",
+     "rio": "Río Pilaya"
+    },
+    {
+     "poblado": "Wancarani",
+     "departamento": "Chuquisaca",
+     "rio": "Río Pilcomayo"
+    },
+    {
+     "poblado": "Duraznal",
+     "departamento": "Chuquisaca",
+     "rio": "Río Pilcomayo"
+    },
+    {
+     "poblado": "Palca Grande",
+     "departamento": "Chuquisaca",
+     "rio": "Río Chinimayu"
+    },
+    {
+     "poblado": "Surima",
+     "departamento": "Chuquisaca",
+     "rio": "Río Chico"
+    },
+    {
+     "poblado": "Puente Chaunaca",
+     "departamento": "Chuquisaca",
+     "rio": "Río Cachimayu"
+    },
+    {
+     "poblado": "San Juan Campo Victoria",
+     "departamento": "Santa Cruz",
+     "rio": "Río Ichilo"
+    },
+    {
+     "poblado": "Avaróa Molle",
+     "departamento": "Santa Cruz",
+     "rio": "Río Ichilo"
+    },
+    {
+     "poblado": "Villa Rosario",
+     "departamento": "Santa Cruz",
+     "rio": "Río Ichilo"
+    },
+    {
+     "poblado": "Barranca General Román",
+     "departamento": "Santa Cruz",
+     "rio": "Río Ichilo"
+    },
+    {
+     "poblado": "La Junta",
+     "departamento": "Santa Cruz",
+     "rio": "Río Piraí"
+    },
+    {
+     "poblado": "La Angostura",
+     "departamento": "Santa Cruz",
+     "rio": "Río Piraí"
+    },
+    {
+     "poblado": "Juntas",
+     "departamento": "Santa Cruz",
+     "rio": "Río Ñancahuasu"
+    },
+    {
+     "poblado": "Puerto Grethel",
+     "departamento": "Cochabamba",
+     "rio": "Río Ichilo"
+    },
+    {
+     "poblado": "Puerto San Pedro",
+     "departamento": "Cochabamba",
+     "rio": "Río Chapare"
+    },
+    {
+     "poblado": "Puerto San Francisco",
+     "departamento": "Cochabamba",
+     "rio": "Río Chipiriri"
+    },
+    {
+     "poblado": "Ichóa",
+     "departamento": "Cochabamba",
+     "rio": "Río Ichóa"
+    },
+    {
+     "poblado": "San Miguel de Isiboro",
+     "departamento": "Cochabamba",
+     "rio": "Río Isiboro"
+    },
+    {
+     "poblado": "San Cristobal",
+     "departamento": "Cochabamba",
+     "rio": "Río Isiboro"
+    },
+    {
+     "poblado": "Incacasani",
+     "departamento": "Cochabamba",
+     "rio": "Río Santa Elena (Cotacajes)"
+    },
+    {
+     "poblado": "Maravillas",
+     "departamento": "Cochabamba",
+     "rio": "Río Santa Elena (Cotacajes)"
+    },
+    {
+     "poblado": "Villa El Carmen",
+     "departamento": "Cochabamba",
+     "rio": "Río Santa Elena (Cotacajes)"
+    },
+    {
+     "poblado": "Gundonovia",
+     "departamento": "Beni",
+     "rio": "Río Isiboro"
+    },
+    {
+     "poblado": "Cimarrón",
+     "departamento": "La Paz",
+     "rio": "Río Cotacajes"
+    },
+    {
+     "poblado": "Cahua",
+     "departamento": "La Paz",
+     "rio": "Río Zongo"
+    },
+    {
+     "poblado": "Apana",
+     "departamento": "La Paz",
+     "rio": "Río Zongo"
+    },
+    {
+     "poblado": "Fariñas",
+     "departamento": "La Paz",
+     "rio": "Río Zongo"
+    },
+    {
+     "poblado": "Santa Rita de Buenos Aires",
+     "departamento": "La Paz",
+     "rio": "Río Coroico"
+    },
+    {
+     "poblado": "Chima",
+     "departamento": "La Paz",
+     "rio": "Río Tipuani"
+    },
+    {
+     "poblado": "Bartolo",
+     "departamento": "La Paz",
+     "rio": "Río Tipuani"
+    },
+    {
+     "poblado": "Angosto Quercano",
+     "departamento": "La Paz",
+     "rio": "Río Mapiri"
+    }
+   ]
+  },
+  {
+   "id": 1561,
+   "numero": "62/2026",
+   "nivel": "AMARILLO",
+   "publicado": "2026-12-24 21:01:39",
+   "inicio": "2026-12-24",
+   "fin": "2027-01-04",
+   "pdf": "https://senamhi.gob.bo/pdf_alertas/alerta_1561.pdf",
+   "tramos": [
+    {
+     "departamento": "Tarija",
+     "rio": "Río Pilcomayo",
+     "poblados": [
+      "Puente Aruma",
+      "Ibibobo",
+      "La Esmeralda",
+      "La Victoria"
+     ],
+     "municipios": [
+      "tarija/villa-montes"
+     ]
+    },
+    {
+     "departamento": "Tarija",
+     "rio": "Río San Juan del Oro",
+     "poblados": [
+      "El Molino",
+      "El Puente"
+     ],
+     "municipios": [
+      "tarija/el-puente"
+     ]
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Río Tupiza",
+     "poblados": [
+      "Tupiza"
+     ],
+     "municipios": [
+      "potosi/tupiza"
+     ]
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Quebrada San Antonio",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Quebrada Remedios",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Río Sococha",
+     "poblados": [
+      "Villazón",
+      "La Quiaca"
+     ],
+     "municipios": [
+      "potosi/villazon"
+     ]
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Río San Juan del Oro",
+     "poblados": [
+      "Chuquiago"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Río Yura",
+     "poblados": [
+      "Yura"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Río Vitichi",
+     "poblados": [
+      "Vitichi"
+     ],
+     "municipios": [
+      "potosi/vitichi"
+     ]
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Río Cotagaita",
+     "poblados": [
+      "Cotagaita"
+     ],
+     "municipios": [
+      "potosi/cotagaita"
+     ]
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Río Tumúsla",
+     "poblados": [
+      "Tumúsla"
+     ],
+     "municipios": [
+      "potosi/cotagaita"
+     ]
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Río Chayanta",
+     "poblados": [
+      "San Pedro",
+      "Chayanta"
+     ],
+     "municipios": [
+      "potosi/san-pedro",
+      "potosi/chayanta"
+     ]
+    },
+    {
+     "departamento": "Potosí",
+     "rio": "Río Grande de Lipez",
+     "poblados": [
+      "San Pablo de Lipez",
+      "San Agustín",
+      "Colcha K"
+     ],
+     "municipios": [
+      "potosi/san-agustin",
+      "potosi/colcha-k"
+     ]
+    },
+    {
+     "departamento": "Santa Cruz",
+     "rio": "Río Parapetí",
+     "poblados": [
+      "Camiri",
+      "Charagua"
+     ],
+     "municipios": [
+      "santa-cruz/camiri",
+      "santa-cruz/charagua-autonomia-guarani-charagua-iyambae"
+     ]
+    },
+    {
+     "departamento": "Santa Cruz",
+     "rio": "Río Cuevo",
+     "poblados": [
+      "Boyuibe",
+      "Cuevo"
+     ],
+     "municipios": [
+      "santa-cruz/boyuibe",
+      "santa-cruz/cuevo"
+     ]
+    },
+    {
+     "departamento": "Santa Cruz",
+     "rio": "Río Grande",
+     "poblados": [
+      "Abapo",
+      "Pailón",
+      "El Puente",
+      "Okinawa",
+      "Cuatro Cañadas"
+     ],
+     "municipios": [
+      "santa-cruz/cabezas",
+      "santa-cruz/pailon",
+      "santa-cruz/el-puente",
+      "santa-cruz/okinawa-uno",
+      "santa-cruz/cuatro-canadas"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Rocha",
+     "poblados": [
+      "Cochabamba Ciudad",
+      "Tiraque"
+     ],
+     "municipios": [
+      "cochabamba/cochabamba",
+      "cochabamba/tiraque"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Taquiña",
+     "poblados": [
+      "Tiquipaya"
+     ],
+     "municipios": [
+      "cochabamba/tiquipaya"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Arque",
+     "poblados": [
+      "Arque",
+      "Capinota"
+     ],
+     "municipios": [
+      "cochabamba/arque",
+      "cochabamba/capinota"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Siches",
+     "poblados": [
+      "Cliza"
+     ],
+     "municipios": [
+      "cochabamba/cliza"
+     ]
+    },
+    {
+     "departamento": "Cochabamba",
+     "rio": "Río Paracaya",
+     "poblados": [
+      "Punata",
+      "Tiraque"
+     ],
+     "municipios": [
+      "cochabamba/punata",
+      "cochabamba/tiraque"
+     ]
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Maniqui",
+     "poblados": [
+      "San Borja"
+     ],
+     "municipios": [
+      "beni/san-borja"
+     ]
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Hondo",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Yacuma",
+     "poblados": [
+      "Santa Ana de Yacuma",
+      "Santa Rosa de Yacuma"
+     ],
+     "municipios": [
+      "beni/santa-rosa"
+     ]
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Apere",
+     "poblados": [
+      "San Borjita",
+      "El Perú"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Tijamuchi",
+     "poblados": [
+      "San Lorenzo de Moxos"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Mamoré",
+     "poblados": [
+      "Camiaco",
+      "Loreto"
+     ],
+     "municipios": [
+      "beni/loreto"
+     ]
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Ibaré",
+     "poblados": [
+      "Puerto Almacén"
+     ],
+     "municipios": [
+      "beni/trinidad"
+     ]
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río San Pablo",
+     "poblados": [
+      "San Pablo"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Beni",
+     "rio": "Río Beni",
+     "poblados": [
+      "Rurrenabaque"
+     ],
+     "municipios": [
+      "beni/puerto-menor-de-rurrenabaque"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Beni",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río La Paz",
+     "poblados": [
+      "Mecapaca",
+      "Palomar",
+      "Huayhuasi comunidades"
+     ],
+     "municipios": [
+      "la-paz/mecapaca"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Irpavi",
+     "poblados": [
+      "Aruntaya",
+      "Irpavi"
+     ],
+     "municipios": [
+      "la-paz/nuestra-senora-de-la-paz"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Choqueyapu",
+     "poblados": [
+      "Plan Autopísta"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Orkojahuira",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Achumani",
+     "poblados": [
+      "Achumani"
+     ],
+     "municipios": [
+      "la-paz/nuestra-senora-de-la-paz"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Achocalla",
+     "poblados": [
+      "Achocalla"
+     ],
+     "municipios": [
+      "la-paz/achocalla"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Suches",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Kheka Jahuira",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Katari",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Desaguadero",
+     "poblados": [
+      "San Andrés de Machaca"
+     ],
+     "municipios": [
+      "la-paz/la-marka-san-andres-de-machaca"
+     ]
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Jacha Jahuira",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Khala Jahuira",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Kheto",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "La Paz",
+     "rio": "Río Mauri",
+     "poblados": [],
+     "municipios": []
+    },
+    {
+     "departamento": "Oruro",
+     "rio": "Río Lauca",
+     "poblados": [
+      "Turco",
+      "Centro Berlín"
+     ],
+     "municipios": [
+      "oruro/turco"
+     ]
+    },
+    {
+     "departamento": "Oruro",
+     "rio": "Río Juchus Jahuira",
+     "poblados": [
+      "Puente Aroma",
+      "Toledo"
+     ],
+     "municipios": [
+      "oruro/toledo"
+     ]
+    },
+    {
+     "departamento": "Oruro",
+     "rio": "Río Desaguadero",
+     "poblados": [
+      "Puente Carasila"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Oruro",
+     "rio": "Río Aroma",
+     "poblados": [
+      "Toledo"
+     ],
+     "municipios": [
+      "oruro/toledo"
+     ]
+    },
+    {
+     "departamento": "Oruro",
+     "rio": "Río Laca Jahuira",
+     "poblados": [
+      "Pampa Aullagas",
+      "Santuario Quillacas"
+     ],
+     "municipios": [
+      "oruro/pampa-aullagas"
+     ]
+    },
+    {
+     "departamento": "Pando",
+     "rio": "Río Acre",
+     "poblados": [
+      "Iñapari",
+      "Cobija Ciudad"
+     ],
+     "municipios": [
+      "pando/cobija"
+     ]
+    },
+    {
+     "departamento": "Pando",
+     "rio": "Río Madre de Dios",
+     "poblados": [
+      "Chivé",
+      "El Sena"
+     ],
+     "municipios": [
+      "pando/sena"
+     ]
+    },
+    {
+     "departamento": "Pando",
+     "rio": "Río Tahuamanu",
+     "poblados": [
+      "Puerto Rico",
+      "Filadelfia",
+      "Porvenir"
+     ],
+     "municipios": [
+      "pando/puerto-rico",
+      "pando/filadelfia",
+      "pando/porvenir"
+     ]
+    },
+    {
+     "departamento": "Pando",
+     "rio": "Río Manuripi",
+     "poblados": [
+      "Soveranía Bella Vista"
+     ],
+     "municipios": []
+    },
+    {
+     "departamento": "Pando",
+     "rio": "Río Orthon",
+     "poblados": [
+      "Teduzara",
+      "Victoria"
+     ],
+     "municipios": []
+    }
+   ],
+   "sin_ubicar": [
+    {
+     "poblado": "Puente Aruma",
+     "departamento": "Tarija",
+     "rio": "Río Pilcomayo"
+    },
+    {
+     "poblado": "La Esmeralda",
+     "departamento": "Tarija",
+     "rio": "Río Pilcomayo"
+    },
+    {
+     "poblado": "La Victoria",
+     "departamento": "Tarija",
+     "rio": "Río Pilcomayo"
+    },
+    {
+     "poblado": "El Molino",
+     "departamento": "Tarija",
+     "rio": "Río San Juan del Oro"
+    },
+    {
+     "poblado": "La Quiaca",
+     "departamento": "Potosí",
+     "rio": "Río Sococha"
+    },
+    {
+     "poblado": "Chuquiago",
+     "departamento": "Potosí",
+     "rio": "Río San Juan del Oro"
+    },
+    {
+     "poblado": "Yura",
+     "departamento": "Potosí",
+     "rio": "Río Yura"
+    },
+    {
+     "poblado": "San Pablo de Lipez",
+     "departamento": "Potosí",
+     "rio": "Río Grande de Lipez"
+    },
+    {
+     "poblado": "Santa Ana de Yacuma",
+     "departamento": "Beni",
+     "rio": "Río Yacuma"
+    },
+    {
+     "poblado": "San Borjita",
+     "departamento": "Beni",
+     "rio": "Río Apere"
+    },
+    {
+     "poblado": "El Perú",
+     "departamento": "Beni",
+     "rio": "Río Apere"
+    },
+    {
+     "poblado": "San Lorenzo de Moxos",
+     "departamento": "Beni",
+     "rio": "Río Tijamuchi"
+    },
+    {
+     "poblado": "Camiaco",
+     "departamento": "Beni",
+     "rio": "Río Mamoré"
+    },
+    {
+     "poblado": "San Pablo",
+     "departamento": "Beni",
+     "rio": "Río San Pablo"
+    },
+    {
+     "poblado": "Palomar",
+     "departamento": "La Paz",
+     "rio": "Río La Paz"
+    },
+    {
+     "poblado": "Huayhuasi comunidades",
+     "departamento": "La Paz",
+     "rio": "Río La Paz"
+    },
+    {
+     "poblado": "Aruntaya",
+     "departamento": "La Paz",
+     "rio": "Río Irpavi"
+    },
+    {
+     "poblado": "Plan Autopísta",
+     "departamento": "La Paz",
+     "rio": "Río Choqueyapu"
+    },
+    {
+     "poblado": "Centro Berlín",
+     "departamento": "Oruro",
+     "rio": "Río Lauca"
+    },
+    {
+     "poblado": "Puente Aroma",
+     "departamento": "Oruro",
+     "rio": "Río Juchus Jahuira"
+    },
+    {
+     "poblado": "Puente Carasila",
+     "departamento": "Oruro",
+     "rio": "Río Desaguadero"
+    },
+    {
+     "poblado": "Santuario Quillacas",
+     "departamento": "Oruro",
+     "rio": "Río Laca Jahuira"
+    },
+    {
+     "poblado": "Iñapari",
+     "departamento": "Pando",
+     "rio": "Río Acre"
+    },
+    {
+     "poblado": "Chivé",
+     "departamento": "Pando",
+     "rio": "Río Madre de Dios"
+    },
+    {
+     "poblado": "Soveranía Bella Vista",
+     "departamento": "Pando",
+     "rio": "Río Manuripi"
+    },
+    {
+     "poblado": "Teduzara",
+     "departamento": "Pando",
+     "rio": "Río Orthon"
+    },
+    {
+     "poblado": "Victoria",
+     "departamento": "Pando",
+     "rio": "Río Orthon"
+    }
+   ]
+  }
+ ],
+ "municipios": {
+  "beni/loreto": {
+   "municipio": "Loreto",
+   "departamento": "Beni",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Mamoré",
+     "poblado": "Loreto"
+    }
+   ]
+  },
+  "beni/puerto-menor-de-rurrenabaque": {
+   "municipio": "Puerto Menor de Rurrenabaque",
+   "departamento": "Beni",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Beni",
+     "poblado": "Rurrenabaque"
+    }
+   ]
+  },
+  "beni/san-borja": {
+   "municipio": "San Borja",
+   "departamento": "Beni",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Maniqui",
+     "poblado": "San Borja"
+    }
+   ]
+  },
+  "beni/santa-rosa": {
+   "municipio": "Santa Rosa",
+   "departamento": "Beni",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Yacuma",
+     "poblado": "Santa Rosa de Yacuma"
+    }
+   ]
+  },
+  "beni/trinidad": {
+   "municipio": "Trinidad",
+   "departamento": "Beni",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Ibaré",
+     "poblado": "Puerto Almacén"
+    }
+   ]
+  },
+  "chuquisaca/azurduy": {
+   "municipio": "Azurduy",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Pilcomayo",
+     "poblado": "Azurduy"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Parapetí",
+     "poblado": "Azurduy"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Azero",
+     "poblado": "Azurduy"
+    }
+   ]
+  },
+  "chuquisaca/camargo": {
+   "municipio": "Camargo",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Chinimayu",
+     "poblado": "Camargo"
+    }
+   ]
+  },
+  "chuquisaca/huacareta": {
+   "municipio": "Huacareta",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Parapetí",
+     "poblado": "San Pablo de Huacareta"
+    }
+   ]
+  },
+  "chuquisaca/incahuasi": {
+   "municipio": "Incahuasi",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Pilcomayo",
+     "poblado": "Incahuasi"
+    }
+   ]
+  },
+  "chuquisaca/monteagudo": {
+   "municipio": "Monteagudo",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Parapetí",
+     "poblado": "Monteagudo"
+    }
+   ]
+  },
+  "chuquisaca/padilla": {
+   "municipio": "Padilla",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Pescado",
+     "poblado": "Padilla"
+    }
+   ]
+  },
+  "chuquisaca/presto": {
+   "municipio": "Presto",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Presto",
+     "poblado": "Presto"
+    }
+   ]
+  },
+  "chuquisaca/san-lucas": {
+   "municipio": "San Lucas",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Pilcomayo",
+     "poblado": "San Lucas"
+    }
+   ]
+  },
+  "chuquisaca/sucre": {
+   "municipio": "Sucre",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Chico",
+     "poblado": "Chuqui Chuqui"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Potolo",
+     "poblado": "Potolo"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Quirpirchaca",
+     "poblado": "Chuquisaca Ciudad"
+    }
+   ]
+  },
+  "chuquisaca/villa-charcas": {
+   "municipio": "Villa Charcas",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Pilcomayo",
+     "poblado": "Villa Charcas"
+    }
+   ]
+  },
+  "chuquisaca/zudanez": {
+   "municipio": "Zudáñez",
+   "departamento": "Chuquisaca",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Zudañes",
+     "poblado": "Zudañez"
+    }
+   ]
+  },
+  "cochabamba/arque": {
+   "municipio": "Arque",
+   "departamento": "Cochabamba",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Arque",
+     "poblado": "Arque"
+    }
+   ]
+  },
+  "cochabamba/capinota": {
+   "municipio": "Capinota",
+   "departamento": "Cochabamba",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Arque",
+     "poblado": "Capinota"
+    }
+   ]
+  },
+  "cochabamba/chimore": {
+   "municipio": "Chimoré",
+   "departamento": "Cochabamba",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Chimoré",
+     "poblado": "Chimoré"
+    }
+   ]
+  },
+  "cochabamba/cliza": {
+   "municipio": "Cliza",
+   "departamento": "Cochabamba",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Siches",
+     "poblado": "Cliza"
+    }
+   ]
+  },
+  "cochabamba/cochabamba": {
+   "municipio": "Cochabamba",
+   "departamento": "Cochabamba",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Rocha",
+     "poblado": "Cochabamba Ciudad"
+    }
+   ]
+  },
+  "cochabamba/entre-rios": {
+   "municipio": "Entre Ríos",
+   "departamento": "Cochabamba",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Ichilo",
+     "poblado": "Bulo Bulo"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Ichilo",
+     "poblado": "Entre Ríos"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Ichilo",
+     "poblado": "Bulo Bulo"
+    }
+   ]
+  },
+  "cochabamba/mizque": {
+   "municipio": "Mizque",
+   "departamento": "Cochabamba",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Mizque",
+     "poblado": "Mizque"
+    }
+   ]
+  },
+  "cochabamba/pojo": {
+   "municipio": "Pojo",
+   "departamento": "Cochabamba",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Mizque",
+     "poblado": "Pojo"
+    }
+   ]
+  },
+  "cochabamba/puerto-villarroel": {
+   "municipio": "Puerto Villarroel",
+   "departamento": "Cochabamba",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Ichilo",
+     "poblado": "Puerto Villarroel"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Ivirgarzama",
+     "poblado": "Ivirgarzama"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Magareño",
+     "poblado": "Ivirgarzama"
+    }
+   ]
+  },
+  "cochabamba/punata": {
+   "municipio": "Punata",
+   "departamento": "Cochabamba",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Paracaya",
+     "poblado": "Punata"
+    }
+   ]
+  },
+  "cochabamba/tiquipaya": {
+   "municipio": "Tiquipaya",
+   "departamento": "Cochabamba",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Taquiña",
+     "poblado": "Tiquipaya"
+    }
+   ]
+  },
+  "cochabamba/tiraque": {
+   "municipio": "Tiraque",
+   "departamento": "Cochabamba",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Rocha",
+     "poblado": "Tiraque"
+    },
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Paracaya",
+     "poblado": "Tiraque"
+    }
+   ]
+  },
+  "cochabamba/villa-tunari": {
+   "municipio": "Villa Tunari",
+   "departamento": "Cochabamba",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Chapare",
+     "poblado": "Villa Tunari"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Eterazama",
+     "poblado": "Eterazama"
+    }
+   ]
+  },
+  "la-paz/achocalla": {
+   "municipio": "Achocalla",
+   "departamento": "La Paz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Achocalla",
+     "poblado": "Achocalla"
+    }
+   ]
+  },
+  "la-paz/caranavi": {
+   "municipio": "Caranavi",
+   "departamento": "La Paz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Coroico",
+     "poblado": "Caranavi"
+    }
+   ]
+  },
+  "la-paz/coroico": {
+   "municipio": "Coroico",
+   "departamento": "La Paz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Coroico",
+     "poblado": "Coroico"
+    }
+   ]
+  },
+  "la-paz/guanay": {
+   "municipio": "Guanay",
+   "departamento": "La Paz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Tipuani",
+     "poblado": "Guanay"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Mapiri",
+     "poblado": "Guanay"
+    }
+   ]
+  },
+  "la-paz/la-asunta": {
+   "municipio": "La Asunta",
+   "departamento": "La Paz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Boopi",
+     "poblado": "La Asunta"
+    }
+   ]
+  },
+  "la-paz/la-marka-san-andres-de-machaca": {
+   "municipio": "La (Marka) San Andrés de Machaca",
+   "departamento": "La Paz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Desaguadero",
+     "poblado": "San Andrés de Machaca"
+    }
+   ]
+  },
+  "la-paz/mapiri": {
+   "municipio": "Mapiri",
+   "departamento": "La Paz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Mapiri",
+     "poblado": "Mapiri"
+    }
+   ]
+  },
+  "la-paz/mecapaca": {
+   "municipio": "Mecapaca",
+   "departamento": "La Paz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río La Paz",
+     "poblado": "Mecapaca"
+    }
+   ]
+  },
+  "la-paz/nuestra-senora-de-la-paz": {
+   "municipio": "Nuestra Señora de La Paz",
+   "departamento": "La Paz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Zongo",
+     "poblado": "Zongo"
+    },
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Irpavi",
+     "poblado": "Irpavi"
+    },
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Achumani",
+     "poblado": "Achumani"
+    }
+   ]
+  },
+  "la-paz/pelechuco": {
+   "municipio": "Pelechuco",
+   "departamento": "La Paz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Tuichi",
+     "poblado": "Pelechuco"
+    }
+   ]
+  },
+  "la-paz/teoponte": {
+   "municipio": "Teoponte",
+   "departamento": "La Paz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Kaka",
+     "poblado": "Teoponte"
+    }
+   ]
+  },
+  "la-paz/tipuani": {
+   "municipio": "Tipuani",
+   "departamento": "La Paz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Tipuani",
+     "poblado": "Tipuani"
+    }
+   ]
+  },
+  "oruro/pampa-aullagas": {
+   "municipio": "Pampa Aullagas",
+   "departamento": "Oruro",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Laca Jahuira",
+     "poblado": "Pampa Aullagas"
+    }
+   ]
+  },
+  "oruro/toledo": {
+   "municipio": "Toledo",
+   "departamento": "Oruro",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Juchus Jahuira",
+     "poblado": "Toledo"
+    },
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Aroma",
+     "poblado": "Toledo"
+    }
+   ]
+  },
+  "oruro/turco": {
+   "municipio": "Turco",
+   "departamento": "Oruro",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Lauca",
+     "poblado": "Turco"
+    }
+   ]
+  },
+  "pando/cobija": {
+   "municipio": "Cobija",
+   "departamento": "Pando",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Acre",
+     "poblado": "Cobija Ciudad"
+    }
+   ]
+  },
+  "pando/filadelfia": {
+   "municipio": "Filadelfia",
+   "departamento": "Pando",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Tahuamanu",
+     "poblado": "Filadelfia"
+    }
+   ]
+  },
+  "pando/porvenir": {
+   "municipio": "Porvenir",
+   "departamento": "Pando",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Tahuamanu",
+     "poblado": "Porvenir"
+    }
+   ]
+  },
+  "pando/puerto-rico": {
+   "municipio": "Puerto Rico",
+   "departamento": "Pando",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Tahuamanu",
+     "poblado": "Puerto Rico"
+    }
+   ]
+  },
+  "pando/sena": {
+   "municipio": "Sena",
+   "departamento": "Pando",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Madre de Dios",
+     "poblado": "El Sena"
+    }
+   ]
+  },
+  "potosi/chayanta": {
+   "municipio": "Chayanta",
+   "departamento": "Potosí",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Chayanta",
+     "poblado": "Chayanta"
+    }
+   ]
+  },
+  "potosi/colcha-k": {
+   "municipio": "Colcha \"K\"",
+   "departamento": "Potosí",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Grande de Lipez",
+     "poblado": "Colcha K"
+    }
+   ]
+  },
+  "potosi/cotagaita": {
+   "municipio": "Cotagaita",
+   "departamento": "Potosí",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Cotagaita",
+     "poblado": "Cotagaita"
+    },
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Tumúsla",
+     "poblado": "Tumúsla"
+    }
+   ]
+  },
+  "potosi/ravelo": {
+   "municipio": "Ravelo",
+   "departamento": "Potosí",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Ravelo",
+     "poblado": "Ravelo"
+    }
+   ]
+  },
+  "potosi/san-agustin": {
+   "municipio": "San Agustín",
+   "departamento": "Potosí",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Grande de Lipez",
+     "poblado": "San Agustín"
+    }
+   ]
+  },
+  "potosi/san-pedro": {
+   "municipio": "San Pedro",
+   "departamento": "Potosí",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Chayanta",
+     "poblado": "San Pedro"
+    }
+   ]
+  },
+  "potosi/tupiza": {
+   "municipio": "Tupiza",
+   "departamento": "Potosí",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Tupiza",
+     "poblado": "Tupiza"
+    }
+   ]
+  },
+  "potosi/villazon": {
+   "municipio": "Villazón",
+   "departamento": "Potosí",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Sococha",
+     "poblado": "Villazón"
+    }
+   ]
+  },
+  "potosi/vitichi": {
+   "municipio": "Vitichi",
+   "departamento": "Potosí",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Vitichi",
+     "poblado": "Vitichi"
+    }
+   ]
+  },
+  "santa-cruz/boyuibe": {
+   "municipio": "Boyuibe",
+   "departamento": "Santa Cruz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Cuevo",
+     "poblado": "Boyuibe"
+    }
+   ]
+  },
+  "santa-cruz/cabezas": {
+   "municipio": "Cabezas",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Ñancahuasu",
+     "poblado": "Cabezas"
+    },
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Grande",
+     "poblado": "Abapo"
+    }
+   ]
+  },
+  "santa-cruz/camiri": {
+   "municipio": "Camiri",
+   "departamento": "Santa Cruz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Parapetí",
+     "poblado": "Camiri"
+    }
+   ]
+  },
+  "santa-cruz/charagua-autonomia-guarani-charagua-iyambae": {
+   "municipio": "Charagua (Autonomía Guaraní Charagua Iyambae)",
+   "departamento": "Santa Cruz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Parapetí",
+     "poblado": "Charagua"
+    }
+   ]
+  },
+  "santa-cruz/cuatro-canadas": {
+   "municipio": "Cuatro Cañadas",
+   "departamento": "Santa Cruz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Grande",
+     "poblado": "Cuatro Cañadas"
+    }
+   ]
+  },
+  "santa-cruz/cuevo": {
+   "municipio": "Cuevo",
+   "departamento": "Santa Cruz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Cuevo",
+     "poblado": "Cuevo"
+    }
+   ]
+  },
+  "santa-cruz/el-puente": {
+   "municipio": "El Puente",
+   "departamento": "Santa Cruz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Grande",
+     "poblado": "El Puente"
+    }
+   ]
+  },
+  "santa-cruz/el-torno": {
+   "municipio": "El Torno",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "El Torno"
+    }
+   ]
+  },
+  "santa-cruz/general-saavedra": {
+   "municipio": "General Saavedra",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "General Saavedra"
+    }
+   ]
+  },
+  "santa-cruz/la-guardia": {
+   "municipio": "La Guardia",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "La Guardia"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "La Guardia"
+    }
+   ]
+  },
+  "santa-cruz/lagunillas": {
+   "municipio": "Lagunillas",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Ñancahuasu",
+     "poblado": "Lagunillas"
+    }
+   ]
+  },
+  "santa-cruz/mairana": {
+   "municipio": "Mairana",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Yapacaní",
+     "poblado": "Mairana"
+    }
+   ]
+  },
+  "santa-cruz/mineros": {
+   "municipio": "Mineros",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "Mineros"
+    }
+   ]
+  },
+  "santa-cruz/montero": {
+   "municipio": "Montero",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "Montero"
+    }
+   ]
+  },
+  "santa-cruz/okinawa-uno": {
+   "municipio": "Okinawa Uno",
+   "departamento": "Santa Cruz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Grande",
+     "poblado": "Okinawa"
+    }
+   ]
+  },
+  "santa-cruz/pailon": {
+   "municipio": "Pailón",
+   "departamento": "Santa Cruz",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Grande",
+     "poblado": "Pailón"
+    }
+   ]
+  },
+  "santa-cruz/porongo": {
+   "municipio": "Porongo",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "Porongo"
+    }
+   ]
+  },
+  "santa-cruz/quirusillas": {
+   "municipio": "Quirusillas",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Yapacaní",
+     "poblado": "Quirusillas"
+    }
+   ]
+  },
+  "santa-cruz/samaipata": {
+   "municipio": "Samaipata",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "Samaipata"
+    }
+   ]
+  },
+  "santa-cruz/san-carlos": {
+   "municipio": "San Carlos",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Surutú",
+     "poblado": "San Carlos"
+    }
+   ]
+  },
+  "santa-cruz/san-juan": {
+   "municipio": "San Juan",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Yapacaní",
+     "poblado": "San Juan de Yapacaní"
+    }
+   ]
+  },
+  "santa-cruz/san-pedro": {
+   "municipio": "San Pedro",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "San Pedro"
+    }
+   ]
+  },
+  "santa-cruz/santa-cruz-de-la-sierra": {
+   "municipio": "Santa Cruz de la Sierra",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "Santa Cruz de la Sierra"
+    }
+   ]
+  },
+  "santa-cruz/trigal": {
+   "municipio": "Trigal",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Yapacaní",
+     "poblado": "Trigal"
+    }
+   ]
+  },
+  "santa-cruz/warnes": {
+   "municipio": "Warnes",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Piraí",
+     "poblado": "Warnes"
+    }
+   ]
+  },
+  "santa-cruz/yapacani": {
+   "municipio": "Yapacaní",
+   "departamento": "Santa Cruz",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Ichilo",
+     "poblado": "San Germán"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Yapacaní",
+     "poblado": "Yapacaní"
+    }
+   ]
+  },
+  "tarija/bermejo": {
+   "municipio": "Bermejo",
+   "departamento": "Tarija",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Bermejo",
+     "poblado": "Bermejo"
+    }
+   ]
+  },
+  "tarija/el-puente": {
+   "municipio": "El Puente",
+   "departamento": "Tarija",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río San Juan del Oro",
+     "poblado": "El Puente"
+    }
+   ]
+  },
+  "tarija/entre-rios": {
+   "municipio": "Entre Ríos",
+   "departamento": "Tarija",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Salinas",
+     "poblado": "Entre Ríos"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Salinas",
+     "poblado": "Los Naranjos"
+    },
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Río Salinas",
+     "poblado": "Salinas"
+    }
+   ]
+  },
+  "tarija/villa-montes": {
+   "municipio": "Villa Montes",
+   "departamento": "Tarija",
+   "nivel": "AMARILLO",
+   "avisos": [
+    {
+     "id": 1561,
+     "nivel": "AMARILLO",
+     "rio": "Río Pilcomayo",
+     "poblado": "Ibibobo"
+    }
+   ]
+  },
+  "tarija/yacuiba": {
+   "municipio": "Yacuiba",
+   "departamento": "Tarija",
+   "nivel": "NARANJA",
+   "avisos": [
+    {
+     "id": 1562,
+     "nivel": "NARANJA",
+     "rio": "Quebradas",
+     "poblado": "Yacuiba"
+    }
+   ]
+  }
+ }
+}
